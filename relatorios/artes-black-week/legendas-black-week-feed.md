@@ -27,3 +27,31 @@ Mande ADM no WhatsApp (42) 99988-6565 e garanta a sua vaga.
 📍 Polo UniCesumar Pinhão: Rua XV de Novembro, nº 54, Sala 2, Centro.
 
 #UniCesumar #Administração #BlackWeek #Pinhão #EducaçãoADistância
+
+## Técnico em Segurança do Trabalho
+A Black Week foi prorrogada no Polo UniCesumar de Pinhão! 🦺
+
+Técnico em Segurança do Trabalho, curso técnico EAD em Pinhão - PR, com o apoio do polo aqui pertinho de você.
+
+💥 Bolsa para o curso todo
+💰 De R$ 495,48 por R$ 178,37/mês
+
+Mande TÉCNICO no WhatsApp (42) 99988-6565 e garanta a sua vaga.
+
+📍 Polo UniCesumar Pinhão: Rua XV de Novembro, nº 54, Sala 2, Centro.
+
+#UniCesumar #SegurançaDoTrabalho #CursoTécnico #BlackWeek #Pinhão #EAD
+
+## Técnico em Contabilidade
+A Black Week foi prorrogada no Polo UniCesumar de Pinhão! 📊
+
+Técnico em Contabilidade, curso técnico EAD em Pinhão - PR, para quem quer aprender uma profissão com o apoio do polo aqui pertinho de você.
+
+💥 Bolsa para o curso todo
+💰 De R$ 355,94 por R$ 99,00/mês
+
+Mande TÉCNICO no WhatsApp (42) 99988-6565 e garanta a sua vaga.
+
+📍 Polo UniCesumar Pinhão: Rua XV de Novembro, nº 54, Sala 2, Centro.
+
+#UniCesumar #Contabilidade #CursoTécnico #BlackWeek #Pinhão #EAD
