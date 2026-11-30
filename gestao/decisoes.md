@@ -5,6 +5,7 @@
 
 | Data | Decisão | Motivo | Alternativas descartadas | Como mediremos | Revisar em |
 |---|---|---|---|---|---|
+| 2026-11-30 | **Prazos das campanhas do polo:** Black Week até **07/12** (prorrogável); Cyber Week de **01/12 a 14/12**. Artes e mensagens usam essas datas | Estender a captação além da Black Friday | Encerrar em 27/11 | Matrículas e leads por palavra-chave até 14/12 | 2026-12-14 |
 | 2026-11-20 | **Pacote Fundador aprovado** para os 10 primeiros alunos da Informática, até 15/12 | Juntar caixa rápido para comprar notebooks | Só taxa de matrícula | Nº de pacotes vendidos até 15/12 | 2026-12-15 |
 | 2026-11-21 | **Modo econômico de tokens:** Durin responde direto o simples, 1 agente por vez, relatórios de 1 página, Central 1x por dia, conversas curtas por assunto, agentes de rotina no Sonnet, Radar Legislativo quinzenal | Uso alto de tokens | Manter o ritmo atual | Uso semanal de tokens | 2026-12-21 |
 | 2026-11-20 | **Mascotes da plataforma de Informática: Theo e Lia** (provisório) — dupla de ~10 anos, roupa do dia a dia, 3D estilo animação, personalidade de diversão + curiosidade; Theo em turquesa e marinho, Lia em coral e amarelo; **os dois brancos — Theo de cabelo preto, Lia loira** (ajuste do Júnior) | Aproximar dos alunos de 8–12 anos e da marca | Personagens anteriores da plataforma | Aceitação das crianças no teste de dezembro | 2026-12-12 |

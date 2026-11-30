@@ -6,7 +6,8 @@
 ## 1. Status e regras de uso (resumo)
 
 - **Vigência NÃO confirmada** (pendências 50/53). Os preços são do site em **20/11**. **Antes de publicar qualquer arte com preço ou "Black Week", o Júnior confere o site oficial no mesmo dia.** Se a campanha acabou, usar só a arte 8 (sem preço).
-- **Sem prazo de término.** Nada de "últimos dias", "só hoje", "última chamada", "termina em". Usar "enquanto a campanha estiver no ar" e "ainda dá tempo".
+- **Prazos definidos pelo Júnior (30/11):** Black Week do polo até **07/12 (prorrogável)**; Cyber Week de **01/12 a 14/12**. Só citar essas datas nas artes depois de o consultor confirmar que a campanha vale no período; "prorrogável" nunca vai na arte.
+- **Sem prazo de término além dessas datas.** Nada de "últimos dias", "só hoje", "última chamada", "termina em". Usar "enquanto a campanha estiver no ar" e "ainda dá tempo".
 - **Nota obrigatória em toda arte com preço:** *"Valor final considerando 50% de desconto da campanha promocional + 10% de desconto por pontualidade."* (técnicos: *"Valores com desconto da campanha promocional e desconto por pontualidade."*). Em stories, a nota vai em letra pequena na base.
 - **Licenciatura = semipresencial**, com encontros presenciais no polo. Nunca "100% EAD/online". Não citar frequência dos encontros.
 - **Sem prometer** emprego, salário, vaga ou concurso. Sem citar concorrente.
