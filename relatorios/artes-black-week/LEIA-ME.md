@@ -7,14 +7,14 @@
 ## 1. Regras de uso
 
 - **Black Week:** "PRORROGADA" (sem citar data). Só **Pedagogia (R$ 246,15)** e **Administração (R$ 238,95)**. Nenhum outro curso nem técnico nas artes da Black Week.
-- **Cyber Week:** **01/12 a 14/12**, com a data na arte: "de 1º a 14 de dezembro". Escopo: licenciaturas, gestão e técnicos (sem percentual), com os preços do plano. **O Júnior pode reduzir o escopo** antes da produção.
-- **Nota obrigatória em toda arte com preço:** *"Valor final considerando 50% de desconto da campanha promocional + 10% de desconto por pontualidade."* (técnicos: *"Valores com desconto da campanha promocional e desconto por pontualidade."*). Em stories, em letra pequena na base.
-- **Licenciatura = semipresencial**, com encontros presenciais no polo. Nunca "100% EAD/online". Sem citar frequência dos encontros.
+- **Cyber Week:** **01/12 a 14/12**, com a data na arte: "de 1º a 14 de dezembro". **Escopo: só cursos de tecnologia**, principalmente Análise e Desenvolvimento de Sistemas (R$ 238,95). Outros cursos de tecnologia: a confirmar pelo Júnior. Sem licenciaturas, gestão nem técnicos na Cyber Week.
+- **Nota obrigatória em toda arte com preço:** *"Valor final considerando 50% de desconto da campanha promocional + 10% de desconto por pontualidade."* Em stories, em letra pequena na base.
+- **Pedagogia (licenciatura) = semipresencial**, com encontros presenciais no polo. Nunca "100% EAD/online". Sem citar frequência dos encontros.
 - **Sem prometer** emprego, salário, vaga ou concurso. Sem citar concorrente. Sem "só hoje" e "última chamada".
 - **Endereço:** Rua XV de Novembro, nº 54, Sala 2, Centro, Pinhão. **WhatsApp:** `[WHATSAPP DO POLO]` (Tânia completa).
-- **Técnicos:** sem percentual. **Marca:** logo e cores oficiais da Unicesumar; sem paleta inventada.
+- **Marca:** logo e cores oficiais da Unicesumar; sem paleta inventada.
 - **Imagens (Gemini):** sem texto na imagem (o texto entra no Canva), sem rosto de menor, sem logo inventado.
-- **Preços do plano:** licenciaturas R$ 228,15 (Pedagogia, Educação Física e Música R$ 246,15) · Administração R$ 238,95 · Ciências Contábeis R$ 250,65 · técnicos a partir de R$ 99/mês.
+- **Preços:** Black Week: Pedagogia R$ 246,15 · Administração R$ 238,95. Cyber Week: Análise e Desenvolvimento de Sistemas R$ 238,95.
 
 Formatos: **F** = feed 1080x1350 · **S** = story 1080x1920.
 
@@ -40,36 +40,25 @@ Formatos: **F** = feed 1080x1350 · **S** = story 1080x1920.
 - Legenda: *Quer organizar o seu negócio ou crescer onde já trabalha? Administração EAD por R$ 238,95/mês na Black Week prorrogada, com o apoio do polo em Pinhão. Mande GESTÃO no WhatsApp [WHATSAPP DO POLO].*
 - Prompt: "Mesa de trabalho organizada com notebook, caderno e café, luz suave, vista superior, sem texto legível, sem rostos, 4:5."
 
-## 3. Cyber Week, de 1º a 14 de dezembro (5 artes)
+## 3. Cyber Week, de 1º a 14 de dezembro (3 artes, só tecnologia)
 
-Em todas, a data "de 1º a 14 de dezembro" aparece na arte.
+Foco: **Análise e Desenvolvimento de Sistemas (tecnólogo, EAD, 30 meses) a R$ 238,95/mês** (preço de Pinhão no relatório de preços de 20/11). Em todas, a data "de 1º a 14 de dezembro" aparece na arte.
+**Outros cursos de tecnologia a confirmar (Júnior):** [ ______ ]. Só entram arte e preço depois da confirmação. Hoje, no relatório de preços, Gestão da Tecnologia da Informação também aparece a R$ 238,95, mas não entra sem o "ok".
 
-**C1 — Feed geral: estude no seu horário (F)**
-- Texto: "Cyber Week: o seu curso a um toque" / "De 1º a 14 de dezembro" / "Aulas ao vivo e gravadas pelo celular, com o apoio do polo em Pinhão" · CTA: "Mande PROFESSOR, GESTÃO ou TÉCNICO no WhatsApp"
-- Legenda: *Cyber Week no Polo Unicesumar Pinhão, de 1º a 14 de dezembro. Estude no seu horário, pelo celular, com um polo de verdade aqui para te apoiar. Mande PROFESSOR, GESTÃO ou TÉCNICO no WhatsApp [WHATSAPP DO POLO].*
-- Prompt: "Mão segurando um smartphone com tela abstrata de interface de estudos (sem texto legível), fundo azul-escuro com linhas de circuito sutis, espaço livre no topo, 4:5."
+**C1 — Feed: ADS (F)**
+- Texto: "Cyber Week: comece sua carreira em tecnologia" / "De 1º a 14 de dezembro" / "Análise e Desenvolvimento de Sistemas · EAD · R$ 238,95/mês" + nota · CTA: "Mande TECNOLOGIA no WhatsApp"
+- Legenda: *Cyber Week no Polo Unicesumar Pinhão, de 1º a 14 de dezembro. Análise e Desenvolvimento de Sistemas EAD por R$ 238,95/mês, com o apoio do polo aqui em Pinhão. Mande TECNOLOGIA no WhatsApp [WHATSAPP DO POLO]. Rua XV de Novembro, nº 54, Sala 2, Centro.*
+- Prompt Gemini: "Mão segurando um smartphone com tela abstrata de código e interface (sem texto legível), fundo azul-escuro com linhas de circuito sutis, espaço livre no topo, 4:5."
 
 **C2 — Story (S)**
-- Texto: "Cyber Week UniCesumar" / "De 1º a 14 de dezembro" / "Graduação e técnico em Pinhão" · CTA: figurinha de link "Manda PROFESSOR, GESTÃO ou TÉCNICO"
-- Legenda: *Cyber Week no Polo Pinhão, de 1º a 14 de dezembro. Manda a sua palavra-chave que eu te respondo.*
-- Prompt: "Fundo vertical azul-escuro com linhas de circuito luminosas, sem texto e sem pessoas, 9:16."
+- Texto: "Cyber Week UniCesumar" / "De 1º a 14 de dezembro" / "Análise e Desenvolvimento de Sistemas · R$ 238,95/mês" + nota · CTA: figurinha de link "Manda TECNOLOGIA"
+- Legenda: *Cyber Week no Polo Pinhão, de 1º a 14 de dezembro. Manda TECNOLOGIA que eu te respondo.*
+- Prompt: "Fundo vertical azul-escuro com linhas de circuito luminosas e blocos de código abstratos, sem texto e sem pessoas, 9:16."
 
-**C3 — Licenciaturas / PROFESSOR (F, carrossel de 3 telas)**
-- Tela 1: "Quer ser professor(a)?" / "Licenciaturas semipresenciais na Cyber Week, de 1º a 14 de dezembro"
-- Tela 2: "Letras, Matemática, História, Geografia e mais" / "R$ 228,15/mês (Pedagogia, Educação Física e Música R$ 246,15)" + nota
-- Tela 3: "Aulas on-line e encontros presenciais aqui no polo" / CTA "Mande PROFESSOR no WhatsApp"
-- Legenda: *Sempre quis dar aula? Licenciaturas semipresenciais na Cyber Week, de 1º a 14 de dezembro: aulas on-line e encontros presenciais aqui no Polo Pinhão, a partir de R$ 228,15/mês. Mande PROFESSOR no WhatsApp [WHATSAPP DO POLO].*
-- Prompt: "Professor(a) de costas escrevendo em quadro desfocado, luz natural quente, sem rostos, sem texto, 4:5."
-
-**C4 — Gestão (F)**
-- Texto: "Cyber Week: cresça na carreira" / "De 1º a 14 de dezembro" / "Administração R$ 238,95 · Ciências Contábeis R$ 250,65 (por mês)" + nota · CTA: "Mande GESTÃO no WhatsApp"
-- Legenda: *Cyber Week, de 1º a 14 de dezembro: Administração EAD por R$ 238,95/mês e Ciências Contábeis por R$ 250,65/mês, com o apoio do polo em Pinhão. Mande GESTÃO no WhatsApp [WHATSAPP DO POLO].*
-- Prompt: "Mesa de trabalho com notebook e calculadora, luz suave, vista superior, sem texto legível, sem rostos, 4:5."
-
-**C5 — Técnicos (S)**
-- Texto: "Curso técnico para começar agora" / "Cyber Week, de 1º a 14 de dezembro" / "A partir de R$ 99/mês" (sem percentual) + nota dos técnicos · CTA: "Manda TÉCNICO no WhatsApp"
-- Legenda: *Curso técnico EAD a partir de R$ 99/mês na Cyber Week, de 1º a 14 de dezembro. Estude no seu ritmo, com o polo aqui em Pinhão. Mande TÉCNICO no WhatsApp [WHATSAPP DO POLO].*
-- Prompt: "Ícones abstratos de ferramentas profissionais em linhas finas sobre fundo claro, minimalista, sem texto, 9:16."
+**C3 — Feed: estude no seu horário (F)**
+- Texto: "Aprenda tecnologia no seu horário" / "Aulas ao vivo e gravadas pelo celular, com o apoio do polo em Pinhão" / "Cyber Week, de 1º a 14 de dezembro" / "R$ 238,95/mês" + nota · CTA: "Mande TECNOLOGIA no WhatsApp"
+- Legenda: *Quer trabalhar com tecnologia? Estude Análise e Desenvolvimento de Sistemas no seu horário, pelo celular, com um polo de verdade em Pinhão. Cyber Week, de 1º a 14 de dezembro, por R$ 238,95/mês. Mande TECNOLOGIA no WhatsApp [WHATSAPP DO POLO].*
+- Prompt: "Mesa com notebook mostrando código desfocado e xícara de café, luz suave, vista superior, sem texto legível, sem rostos, 4:5."
 
 ## 4. Item opcional — Reabertura de ex-alunos (S ou mensagem 1 a 1, nunca feed)
 
@@ -80,18 +69,17 @@ Em todas, a data "de 1º a 14 de dezembro" aparece na arte.
 
 ## 5. Checagem e ordem de produção
 
-**Checagem (Júnior marca antes de publicar):** nota 50%+10% legível [ ] · datas corretas (Black Week "PRORROGADA" sem data; Cyber de 1º a 14/12) [ ] · Black Week só com Pedagogia e Administração [ ] · licenciatura como semipresencial [ ] · sem promessa de emprego [ ] · técnico sem percentual [ ] · endereço e WhatsApp preenchidos [ ] · logo e cores oficiais [ ] · sem rosto ou nome de aluno sem autorização [ ]
+**Checagem (Júnior marca antes de publicar):** nota 50%+10% legível [ ] · datas corretas (Black Week "PRORROGADA" sem data; Cyber de 1º a 14/12) [ ] · Black Week só com Pedagogia e Administração [ ] · Cyber Week só tecnologia [ ] · Pedagogia como semipresencial [ ] · sem promessa de emprego ou vaga na área [ ] · endereço e WhatsApp preenchidos [ ] · logo e cores oficiais [ ] · sem rosto ou nome de aluno sem autorização [ ]
 
 **Ordem:** Júnior aprova → Tânia produz no Canva → Júnior aprova a arte final → publicação.
 
 | Ordem | Arte | Júnior aprova | Tânia produz | Prazo |
 |---|---|---|---|---|
-| 0 | Escopo da Cyber Week (manter ou reduzir) | Júnior | — | Hoje 30/11 |
+| 0 | Confirmar outros cursos de tecnologia (opcional) | Júnior | — | Hoje 30/11 |
 | 1 | C1 e C2 (abrem a Cyber Week) | Júnior | Tânia | Hoje 30/11, para publicar em 01/12 |
 | 2 | B1 e B2 (Black Week prorrogada) | Júnior | Tânia | Hoje 30/11 |
-| 3 | B3, B4, C3 e C4 | Júnior | Tânia | Ter 01/12 |
-| 4 | C5 (técnicos) | Júnior | Tânia | Qua 02/12 |
-| 5 | Item opcional (ex-alunos) | Júnior | Tânia | Se o Júnior pedir |
+| 3 | B3, B4 e C3 | Júnior | Tânia | Ter 01/12 |
+| 4 | Item opcional (ex-alunos) | Júnior | Tânia | Se o Júnior pedir |
 
 ## Alertas
 
@@ -101,9 +89,9 @@ Em todas, a data "de 1º a 14 de dezembro" aparece na arte.
 
 ## Próximas ações
 
-1. Júnior: decidir o escopo da Cyber Week (manter ou reduzir) e aprovar os textos — **hoje, 30/11**.
+1. Júnior: confirmar se entra outro curso de tecnologia na Cyber Week e aprovar os textos — **hoje, 30/11**.
 2. Tânia: produzir C1, C2, B1 e B2 no Canva e completar o WhatsApp — **hoje**.
 3. Júnior: aprovar a arte final pelo WhatsApp antes de qualquer publicação — **diariamente**.
-4. Celeborn: acompanhar a palavra-chave de entrada (PROFESSOR/GESTÃO/TÉCNICO) para medir qual arte funcionou — **até 14/12**.
+4. Celeborn: acompanhar a palavra-chave de entrada (PROFESSOR/GESTÃO/TECNOLOGIA) para medir qual arte funcionou — **até 14/12**.
 
 — Merry, Gerente de Marketing
