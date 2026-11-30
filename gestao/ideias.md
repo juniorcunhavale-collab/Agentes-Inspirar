@@ -43,3 +43,4 @@
 | 36 | Oferta para escolas sem laboratório (ex.: EM Norberto, Indicação 848/2023): oficina com kits próprios ou computação desplugada | Informática | Nori | — | 💡 | Rede tem ~1 computador para 23 alunos |
 | 37 | **Formaturas Inspirar 2027** (polo + inglês): pacotes de fotos e celebração vendidos antecipadamente em 10 parcelas, com caixinha separada | Grupo | Júnior (2026-11-20) | — | 🔍 | Plano completo em `relatorios/2026-11-20-plano-formaturas-2027.md`; depende do sinal verde da Unicesumar |
 | 3 | Base única de clientes (todos os alunos/ex-alunos/leads de todas as frentes) | Grupo | Implantação | — | 💡 | Pré-requisito para cross-sell |
+| 21 | Série de Stories sazonal: "dia de chuva é dia de estudar" (previsão de chuva em Pinhão no fim de semana de 28–29/11) e outros ganchos locais (clima, datas da cidade) | Unicesumar | Artes Black Week 27/11 | — | 💡 | Barata de produzir com o gerador de stories (`ferramentas/stories-preco/`) |

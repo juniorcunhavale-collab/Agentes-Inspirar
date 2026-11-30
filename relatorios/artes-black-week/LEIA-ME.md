@@ -1,97 +1,43 @@
-# Artes Black Week / Cyber Week — Polo Unicesumar Pinhão
+# Artes da Black Week UniCesumar (polo Pinhão): guia para continuar
 
-> Merry, Gerente de Marketing · 30/11/2026 · **RASCUNHO PARA APROVAÇÃO DO JÚNIOR. Nada é publicado sem o "ok".**
-> Base: `relatorios/2026-11-20-plano-black-week-polo.md` e `relatorios/2026-11-20-precos-black-week-pinhao.md`.
-> Decisões do Júnior (30/11): datas e escopo abaixo são definitivos; substituem as regras anteriores.
+**Última atualização:** 30/11/2026 · **Responsável:** Merry (Marketing), pela Direção (Durin) · Júnior aprova tudo.
 
-## 1. Regras de uso
+## O que existe (pasta `relatorios/artes-black-week/`)
+| Peça | Arquivos finais | Estado |
+|---|---|---|
+| Administração (feed) | `instagram-1080x1350/administracao.png` + `legenda-administracao.md` | Aprovada pelo Júnior |
+| Administração (stories/status, sem preço) | `stories-1080x1920/administracao-story-status.png` | Pronta |
+| Carrossel de gestão (4 telas) | `instagram-1080x1350/carrossel-gestao-1de4…4de4.png` + `legenda-carrossel-gestao.md` | Publicado em 25–27/11; o Instagram cortou em 1:1 e precisou ser repostado em 4:5 (pend. 86) |
+| Stories com preço (Adm. R$ 191,16 · Contábeis R$ 200,52 · Pedagogia R$ 196,92) | `stories-1080x1920/story-*.png` (sem faixa) e `story-*-so-hoje.png` (faixa "BLACK FRIDAY · SÓ HOJE", só valia em 27/11) | Prontas |
+| Rascunhos antigos | `01…08-*.png` na pasta principal, `artes.html` | Substituídos pelos finais acima |
 
-- **Black Week:** "PRORROGADA" (sem citar data). Só **Pedagogia (R$ 196,92)** e **Administração (R$ 191,16)**. Nenhum outro curso nem técnico nas artes da Black Week.
-- **Cyber Week:** **01/12 a 14/12**, com a data na arte: "de 1º a 14 de dezembro". **Escopo: só cursos de tecnologia**, principalmente Análise e Desenvolvimento de Sistemas (R$ 238,95). Outros cursos de tecnologia: a confirmar pelo Júnior. Sem licenciaturas, gestão nem técnicos na Cyber Week.
-- **Nota obrigatória em toda arte com preço:** *"Valor final considerando 50% de desconto da campanha promocional + 10% de desconto por pontualidade."* Em stories, em letra pequena na base.
-- **Pedagogia (licenciatura) = semipresencial**, com encontros presenciais no polo. Nunca "100% EAD/online". Sem citar frequência dos encontros.
-- **Sem prometer** emprego, salário, vaga ou concurso. Sem citar concorrente. Sem "só hoje" e "última chamada".
-- **Endereço:** Rua XV de Novembro, nº 54, Sala 2, Centro, Pinhão. **WhatsApp:** (42) 99988-6565.
-- **Marca:** logo e cores oficiais da Unicesumar; sem paleta inventada.
-- **Imagens (Gemini):** sem texto na imagem (o texto entra no Canva), sem rosto de menor, sem logo inventado.
-- **Preços:** Black Week: Pedagogia R$ 196,92 · Administração R$ 191,16. Cyber Week: Análise e Desenvolvimento de Sistemas R$ 191,16.
+Ainda **não geradas** (pend. 87): carrossel de Pedagogia/licenciaturas, "Matrícula em 3 passos", Black Friday "3 caminhos" no novo padrão, stories de atendimento até 20h.
 
-Formatos: **F** = feed 1080x1350 · **S** = story 1080x1920.
+## Dados fixos
+WhatsApp do polo **(42) 99988-6565** · Polo UniCesumar Pinhão, Rua XV de Novembro, nº 54, Sala 2, Centro, Pinhão, Paraná · Instagram @unicesumarpinhao · Palavras-chave: GESTÃO, PROFESSOR, TÉCNICO.
 
-## 2. Black Week PRORROGADA (4 artes)
+## Regras de conteúdo (do plano da Black Week e das decisões do Júnior)
+- Sem "EAD" nos títulos dos cursos. Licenciatura/Pedagogia = **semipresencial, com encontros no polo**; nunca "100% EAD/online"; não informar a frequência dos encontros até o consultor confirmar.
+- Nunca prometer emprego, salário ou aprovação. Não citar concorrente.
+- "% OFF" só com a **nota do desconto** (na tela final do carrossel e na legenda). Desconto real ≠ anunciado: valores de 25/11 = 55% real ("60%" no site); valores de 27/11 = 64% real ("70%"). Dúvida → usar "até".
+- Antes de publicar: vigência confirmada pelo consultor (pend. 50/85). "Só hoje" só com data final confirmada.
+- Carrossel: selo preto "60% OFF" (sem "ATÉ") no canto inferior esquerdo das telas 1–3; endereço, WhatsApp e nota do desconto **só na última tela**; sem numeração (1/4).
 
-**B1 — Feed: duas opções (F)**
-- Texto: "Black Week PRORROGADA" / "Pedagogia R$ 196,92 · Administração R$ 191,16 (por mês)" + nota · CTA: "Mande PROFESSOR ou GESTÃO no WhatsApp (42) 99988-6565"
-- Legenda: *Black Week prorrogada no Polo Unicesumar Pinhão! Pedagogia semipresencial por R$ 196,92/mês e Administração EAD por R$ 191,16/mês. Mande PROFESSOR ou GESTÃO no WhatsApp (42) 99988-6565. Rua XV de Novembro, nº 54, Sala 2, Centro.*
-- Prompt Gemini: "Fundo escuro elegante com detalhes em laranja e azul, duas faixas de luz verticais abstratas, sem texto, sem pessoas, espaço livre no centro, 4:5."
+## Padrão técnico (CLAUDE.md §3.2)
+Feed/carrossel **1080 x 1350 (4:5)**; stories/status **1080 x 1920 (9:16)**, ~250 px livres em cima e embaixo; PNG. Passar tudo por `ferramentas/padronizar-arte.py`.
+- `ferramentas/selo-60-off.py`: desenha o selo preto sobre uma arte (`python3 ferramentas/selo-60-off.py ENTRADA SAIDA X_CENTRO Y_CENTRO ESCALA`).
+- `ferramentas/stories-preco/`: gera stories com preço por código (HTML + Playwright). Edite `gerar.py` (lista de cursos, preços, foto) e rode `python3 gerar.py && node shot.js`; versão com faixa: `gerar-sohoje.py` + `shot-sohoje.js`.
 
-**B2 — Story (S)**
-- Texto: "Black Week PRORROGADA" / "Pedagogia R$ 196,92 · Administração R$ 191,16" + nota · CTA: figurinha de link "Manda PROFESSOR ou GESTÃO"
-- Legenda: *Black Week prorrogada! Manda a sua palavra-chave que eu te respondo.*
-- Prompt: "Fundo vertical em degradê escuro com formas geométricas luminosas, sem texto e sem pessoas, 9:16."
+## Lições do Gemini (para não repetir)
+1. Anexar sempre a **logo oficial** + uma arte aprovada como referência de estilo; peças seguintes, também a anterior como referência de layout.
+2. O Gemini **erra texto e número** (já saiu telefone com dígito faltando, "mercado trabalho", "te a ajuda") e **não obedece o tamanho**. Corrigir direto na imagem por código, não insistir no prompt; não confiar em "remover" elementos por edição: gerar de novo ou editar por código.
+3. Prompt por **uma peça por vez**, completo, sem blocos para juntar (o Júnior se perde com blocos).
+4. No Instagram, escolher **"Original"/4:5** no ícone de proporção ao postar (o padrão cortou em 1:1).
 
-**B3 — Pedagogia (F)**
-- Texto: "Quer ser professor(a)?" / "Pedagogia semipresencial: aulas on-line e encontros presenciais no polo" / "R$ 196,92/mês" + nota · CTA: "Mande PROFESSOR no WhatsApp"
-- Legenda: *Sempre quis dar aula? Pedagogia semipresencial na Black Week prorrogada: aulas on-line e encontros presenciais aqui no Polo Pinhão, por R$ 196,92/mês. Mande PROFESSOR no WhatsApp (42) 99988-6565.*
-- Prompt: "Sala de aula acolhedora vista de costas, quadro desfocado, luz natural quente, sem rostos, sem texto, 4:5."
-
-**B4 — Administração (F)**
-- Texto: "Cresça na carreira sem sair de Pinhão" / "Administração EAD · R$ 191,16/mês" + nota · CTA: "Mande GESTÃO no WhatsApp"
-- Legenda: *Quer organizar o seu negócio ou crescer onde já trabalha? Administração EAD por R$ 191,16/mês na Black Week prorrogada, com o apoio do polo em Pinhão. Mande GESTÃO no WhatsApp (42) 99988-6565.*
-- Prompt: "Mesa de trabalho organizada com notebook, caderno e café, luz suave, vista superior, sem texto legível, sem rostos, 4:5."
-
-## 3. Cyber Week, de 1º a 14 de dezembro (3 artes, só tecnologia)
-
-Foco: **Análise e Desenvolvimento de Sistemas (tecnólogo, EAD, 30 meses) a R$ 238,95/mês** (preço de Pinhão no relatório de preços de 20/11). Em todas, a data "de 1º a 14 de dezembro" aparece na arte.
-**Outros cursos de tecnologia a confirmar (Júnior):** [ ______ ]. Só entram arte e preço depois da confirmação. Hoje, no relatório de preços, Gestão da Tecnologia da Informação também aparece a R$ 238,95, mas não entra sem o "ok".
-
-**C1 — Feed: ADS (F)**
-- Texto: "Cyber Week: comece sua carreira em tecnologia" / "De 1º a 14 de dezembro" / "Análise e Desenvolvimento de Sistemas · EAD · R$ 238,95/mês" + nota · CTA: "Mande TECNOLOGIA no WhatsApp"
-- Legenda: *Cyber Week no Polo Unicesumar Pinhão, de 1º a 14 de dezembro. Análise e Desenvolvimento de Sistemas EAD por R$ 238,95/mês, com o apoio do polo aqui em Pinhão. Mande TECNOLOGIA no WhatsApp (42) 99988-6565. Rua XV de Novembro, nº 54, Sala 2, Centro.*
-- Prompt Gemini: "Mão segurando um smartphone com tela abstrata de código e interface (sem texto legível), fundo azul-escuro com linhas de circuito sutis, espaço livre no topo, 4:5."
-
-**C2 — Story (S)**
-- Texto: "Cyber Week UniCesumar" / "De 1º a 14 de dezembro" / "Análise e Desenvolvimento de Sistemas · R$ 238,95/mês" + nota · CTA: figurinha de link "Manda TECNOLOGIA"
-- Legenda: *Cyber Week no Polo Pinhão, de 1º a 14 de dezembro. Manda TECNOLOGIA que eu te respondo.*
-- Prompt: "Fundo vertical azul-escuro com linhas de circuito luminosas e blocos de código abstratos, sem texto e sem pessoas, 9:16."
-
-**C3 — Feed: estude no seu horário (F)**
-- Texto: "Aprenda tecnologia no seu horário" / "Aulas ao vivo e gravadas pelo celular, com o apoio do polo em Pinhão" / "Cyber Week, de 1º a 14 de dezembro" / "R$ 238,95/mês" + nota · CTA: "Mande TECNOLOGIA no WhatsApp"
-- Legenda: *Quer trabalhar com tecnologia? Estude Análise e Desenvolvimento de Sistemas no seu horário, pelo celular, com um polo de verdade em Pinhão. Cyber Week, de 1º a 14 de dezembro, por R$ 238,95/mês. Mande TECNOLOGIA no WhatsApp (42) 99988-6565.*
-- Prompt: "Mesa com notebook mostrando código desfocado e xícara de café, luz suave, vista superior, sem texto legível, sem rostos, 4:5."
-
-## 4. Item opcional — Reabertura de ex-alunos (S ou mensagem 1 a 1, nunca feed)
-
-- Só se o Júnior quiser; sem valor na arte, a condição vem do polo.
-- Texto: "Quer voltar a estudar?" / "Reabertura de matrícula para quem já estudou com a gente" · CTA: "Me chama no WhatsApp"
-- Legenda: *Já estudou com a gente e parou? Fale com o polo e veja como retomar. (42) 99988-6565*
-- Prompt: "Porta de entrada acolhedora com luz dourada ao fundo, sem rostos, sem texto, 9:16."
-
-## 5. Checagem e ordem de produção
-
-**Checagem (Júnior marca antes de publicar):** nota 50%+10% legível [ ] · datas corretas (Black Week "PRORROGADA" sem data; Cyber de 1º a 14/12) [ ] · Black Week só com Pedagogia e Administração [ ] · Cyber Week só tecnologia [ ] · Pedagogia como semipresencial [ ] · sem promessa de emprego ou vaga na área [ ] · endereço e WhatsApp preenchidos [ ] · logo e cores oficiais [ ] · sem rosto ou nome de aluno sem autorização [ ]
-
-**Ordem:** Júnior aprova → Tânia produz no Canva → Júnior aprova a arte final → publicação.
-
-| Ordem | Arte | Júnior aprova | Tânia produz | Prazo |
+## Campanhas e prazos (decisão do Júnior, 30/11 — datas confirmadas por ele, sem depender do consultor)
+| Campanha | Prazo na arte | Cursos | Preço | Palavra-chave |
 |---|---|---|---|---|
-| 0 | Confirmar outros cursos de tecnologia (opcional) | Júnior | — | Hoje 30/11 |
-| 1 | C1 e C2 (abrem a Cyber Week) | Júnior | Tânia | Hoje 30/11, para publicar em 01/12 |
-| 2 | B1 e B2 (Black Week prorrogada) | Júnior | Tânia | Hoje 30/11 |
-| 3 | B3, B4 e C3 | Júnior | Tânia | Ter 01/12 |
-| 4 | Item opcional (ex-alunos) | Júnior | Tânia | Se o Júnior pedir |
+| **Black Week** | "PRORROGADA" (sem data) | Só **Pedagogia** e **Administração** | Pedagogia R$ 196,92 · Administração R$ 191,16 | PROFESSOR · GESTÃO |
+| **Cyber Week** | "de 1º a 14 de dezembro" | Só **tecnologia**, principalmente Análise e Desenvolvimento de Sistemas; outros a confirmar (Júnior) | ADS: R$ 238,95 (a confirmar com a nota/desconto) | TECNOLOGIA |
 
-## Alertas
-
-1. Cyber Week começa amanhã (01/12): C1 e C2 são a prioridade de hoje.
-2. Tânia é contratada para Idiomas; artes do polo são trabalho extra a combinar com o Júnior.
-3. Fim da Cyber Week em 14/12: programar a retirada das artes no dia seguinte.
-
-## Próximas ações
-
-1. Júnior: confirmar se entra outro curso de tecnologia na Cyber Week e aprovar os textos — **hoje, 30/11**.
-2. Tânia: produzir C1, C2, B1 e B2 no Canva e completar o WhatsApp — **hoje**.
-3. Júnior: aprovar a arte final pelo WhatsApp antes de qualquer publicação — **diariamente**.
-4. Celeborn: acompanhar a palavra-chave de entrada (PROFESSOR/GESTÃO/TECNOLOGIA) para medir qual arte funcionou — **até 14/12**.
-
-— Merry, Gerente de Marketing
+Artes específicas por campanha, sempre no padrão visual das peças aprovadas (logo oficial, foto redonda, preço grande com "de" riscado, botão coral com a palavra-chave, botão azul com o WhatsApp, rodapé). Stories com preço saem por `ferramentas/stories-preco/` (editar `gerar.py`). A nota do desconto precisa ser reescrita para a Black Week/Cyber Week (Júnior vai confirmar).
