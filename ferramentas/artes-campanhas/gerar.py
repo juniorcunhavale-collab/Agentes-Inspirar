@@ -5,7 +5,7 @@ Edite CURSOS (preços, textos) e FAIXA (texto da faixa preta; '' = sem faixa).""
 import pathlib
 NOTA="Valor final considerando o desconto da campanha promocional + 10% de desconto por pontualidade (pagando em dia). Condição válida enquanto a campanha estiver no ar."
 CURSOS=[
- dict(id='black-pedagogia',tema='black',titulo='Pedagogia',sub='Semipresencial, com encontros no polo',de='R$ 546,99',por='196,92',foto='foto-ped.jpg',palavra='PROFESSOR',faixa='PRORROGADA',faixa2='BOLSA PARA O CURSO TODO',selo='BLACK WEEK UNICESUMAR'),
+ dict(id='black-pedagogia',tema='black',titulo='Pedagogia',sub='Semipresencial, com encontros no polo',de='R$ 546,99',por='196,92',foto='foto-ped-mulher.jpg',palavra='PROFESSOR',faixa='PRORROGADA',faixa2='BOLSA PARA O CURSO TODO',selo='BLACK WEEK UNICESUMAR'),
  dict(id='black-administracao',tema='black',titulo='Administração',sub='',de='R$ 530,99',por='191,16',foto='foto-adm.jpg',palavra='GESTÃO',faixa='PRORROGADA',selo='BLACK WEEK UNICESUMAR'),
  dict(id='cyber-ads',tema='cyber',titulo='Análise e Desenvolvimento de Sistemas',sub='Graduação · aprenda a programar',de='R$ 530,99',por='238,95',icone='&lt;/&gt;',palavra='TECNOLOGIA',faixa='',selo='CYBER WEEK UNICESUMAR'),
  dict(id='cyber-ia',tema='cyber',titulo='Inteligência Artificial',sub='Graduação · o curso do futuro',de='R$ 530,99',por='238,95',icone='IA',palavra='TECNOLOGIA',faixa='',selo='CYBER WEEK UNICESUMAR'),
@@ -58,4 +58,6 @@ m.style.left='-26px';m.style.right='-26px';m.style.bottom='4px';m.style.height=(
 pathlib.Path('saida').mkdir(exist_ok=True)
 for c in CURSOS:
     for f in F: pathlib.Path(f"saida/{c['id']}-{f}.html").write_text(html(c,f))
+import shutil,glob
+for f in ['logo.png']+glob.glob('foto-*.jpg'): shutil.copy(f,'saida/'+f)
 print(len(CURSOS)*2,'artes')
