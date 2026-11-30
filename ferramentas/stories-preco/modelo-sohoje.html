@@ -1,0 +1,44 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:"Inter","Inter Display",Arial,sans-serif;color:#1c2452;
+ background:radial-gradient(900px 700px at 100% 0%,#ffffff 0%,transparent 60%),linear-gradient(180deg,#e3f2f9 0%,#e9f2f7 100%)}
+.faixa{position:absolute;left:-60px;top:276px;width:1200px;height:92px;background:#0a0a0f;transform:rotate(-2.2deg);display:flex;align-items:center;justify-content:center;gap:26px;
+ color:#ffc43d;font-weight:900;font-size:54px;letter-spacing:2px;border-top:7px solid #ff7a45;border-bottom:7px solid #ff7a45;box-shadow:0 10px 24px #0a0a0f55;z-index:5}
+.faixa i{font-style:normal;color:#fff;font-size:40px}
+.abs{position:absolute}
+.ribbon{left:40px;top:396px;height:90px;width:600px;background:#ffc43d;color:#1c2452;font-weight:900;font-size:34px;letter-spacing:.5px;
+ display:flex;align-items:center;justify-content:center;clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%);box-shadow:0 8px 0 #d9a21c}
+.logo{left:760px;top:372px;width:240px}
+.titulo{left:0;width:1080px;top:530px;text-align:center;font-weight:900;white-space:nowrap}
+.marca{position:absolute;background:#ffc43d;border-radius:14px;transform:rotate(-1.6deg);z-index:-1;
+ clip-path:polygon(0 18%,3% 0,30% 8%,60% 0,100% 10%,98% 55%,100% 100%,70% 92%,35% 100%,4% 90%)}
+.sub{left:0;width:1080px;top:688px;text-align:center;font-weight:600;font-size:32px}
+.foto{left:395px;top:735px;width:290px;height:290px;border-radius:50%;border:12px solid #fff;object-fit:cover;box-shadow:0 14px 34px #1c245240}
+.card{left:90px;top:990px;width:900px;height:272px;background:#fff;border-radius:44px;box-shadow:0 14px 34px #1c245233;text-align:center;padding-top:22px}
+.de{font-size:38px;font-weight:600;color:#4a5280}.de s{color:#b53a3a;text-decoration-thickness:4px}
+.preco{display:flex;justify-content:center;align-items:baseline;gap:10px;margin-top:2px}
+.rs{font-size:60px;font-weight:800}.valor{font-size:136px;font-weight:900;letter-spacing:-3px;line-height:1.05}.mes{font-size:46px;font-weight:700}
+.cta{left:90px;top:1282px;width:900px;height:92px;background:#ff7a45;border-radius:60px;color:#fff;font-weight:800;font-size:42px;display:flex;align-items:center;justify-content:center}
+.cta b{color:#ffc43d;margin:0 12px}
+.pill{left:90px;top:1392px;width:900px;height:118px;background:#0d153d;border-radius:70px;color:#fff;text-align:center;padding-top:10px}
+.pill .a{font-size:30px;font-weight:600}.pill .b{font-size:60px;font-weight:900;letter-spacing:1px;line-height:1.1}
+.rod{left:60px;width:960px;text-align:center;color:#2f3868}
+.end{top:1526px;font-size:26px;line-height:1.25;font-weight:700}.nota{top:1596px;font-size:21px;line-height:1.3;font-weight:500}
+</style></head><body>
+<div class="faixa"><i>★</i>BLACK FRIDAY · SÓ HOJE<i>★</i></div>
+<div class="abs ribbon">BLACK WEEK UNICESUMAR</div>
+<img class="abs logo" src="logo.png">
+<div class="abs titulo" id="t"><span id="tt" style="position:relative;display:inline-block;z-index:1">{{titulo}}<span class="marca" id="m"></span></span></div>
+<div class="abs sub">{{sub}}</div>
+<img class="abs foto" src="{{foto}}">
+<div class="abs card"><div class="de">de <s>{{de}}</s> por</div>
+ <div class="preco"><span class="rs">R$</span><span class="valor">{{por}}</span><span class="mes">/mês</span></div></div>
+<div class="abs cta">Mande<b>{{palavra}}</b>no WhatsApp</div>
+<div class="abs pill"><div class="a">WhatsApp</div><div class="b">(42) 99988-6565</div></div>
+<div class="abs rod end">Polo UniCesumar Pinhão<br><span style="font-weight:500">Rua XV de Novembro, nº 54, Sala 2, Centro, Pinhão, Paraná</span></div>
+<div class="abs rod nota">Valor final considerando o desconto da campanha promocional + 10% de desconto por pontualidade (pagando em dia). Condição válida enquanto a campanha estiver no ar.</div>
+<script>
+const t=document.getElementById('t'),tt=document.getElementById('tt'),m=document.getElementById('m');
+let s=130; t.style.fontSize=s+'px'; while(tt.offsetWidth>940&&s>50){s-=4;t.style.fontSize=s+'px'}
+m.style.left='-26px';m.style.right='-26px';m.style.bottom='4px';m.style.height=(s*0.52)+'px';
+</script></body></html>
