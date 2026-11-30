@@ -89,6 +89,7 @@
 | 82 | Custo de impressão do caderno, certificados e produtos do Bronze | Financeiro | Fíli | 2026-12-10 | ⬜ | Roteiros do Bronze |
 | 83 | **Responder ao Telchar:** D1–D6 (`relatorios/2026-11-21-decisoes-estrutura-plataforma.md`, recomendação = todas "A"), nome do certificado Ouro ("Mestre Digital" ou "Programador Digital"), atalho de salvar do Word nos notebooks, e **OK para publicar** o registro de tempos | Informática | Júnior | 2026-11-27 (publicar até 04/12) | ⬜ | Telchar |
 | 84 | Autorização dos responsáveis para o teste com crianças de 12/12 | Operações | Orthanc → Júnior | 2026-12-05 | ⬜ | Ficha de teste |
+| 85 | **Artes Black Week / Cyber Week:** conferir o site oficial da Unicesumar (campanha ainda no ar? preço de Pinhão), decidir "com preço" ou arte 8 "sem preço", aprovar e liberar para a Tânia produzir (artes 8, 2 e 3 hoje; demais até 02/12). Ver `relatorios/artes-black-week/LEIA-ME.md` | Marketing | Júnior aprova → Tânia produz (Merry apoia) | 2026-11-30 | ⬜ | Pedido do Júnior 30/11 |
 | 3 | Rodar o primeiro `/diagnostico` geral do negócio após o contexto preenchido | Grupo | Durin | [definir] | ⬜ | Implantação |
 
 ## Concluídas
