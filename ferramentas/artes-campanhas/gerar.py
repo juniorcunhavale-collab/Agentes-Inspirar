@@ -5,7 +5,7 @@ Edite CURSOS (preços, textos) e FAIXA (texto da faixa preta; '' = sem faixa).""
 import pathlib
 NOTA="Valor final considerando o desconto da campanha promocional + 10% de desconto por pontualidade (pagando em dia). Condição válida enquanto a campanha estiver no ar."
 CURSOS=[
- dict(id='black-pedagogia',tema='black',titulo='Pedagogia',sub='Semipresencial, com encontros no polo',de='R$ 546,99',por='196,92',foto='foto-ped.jpg',palavra='PROFESSOR',faixa='PRORROGADA',selo='BLACK WEEK UNICESUMAR'),
+ dict(id='black-pedagogia',tema='black',titulo='Pedagogia',sub='Semipresencial, com encontros no polo',de='R$ 546,99',por='196,92',foto='foto-ped.jpg',palavra='PROFESSOR',faixa='PRORROGADA',faixa2='BOLSA PARA O CURSO TODO',selo='BLACK WEEK UNICESUMAR'),
  dict(id='black-administracao',tema='black',titulo='Administração',sub='',de='R$ 530,99',por='191,16',foto='foto-adm.jpg',palavra='GESTÃO',faixa='PRORROGADA',selo='BLACK WEEK UNICESUMAR'),
  dict(id='cyber-ads',tema='cyber',titulo='Análise e Desenvolvimento de Sistemas',sub='Graduação · aprenda a programar',de='R$ 530,99',por='238,95',icone='&lt;/&gt;',palavra='TECNOLOGIA',faixa='',selo='CYBER WEEK UNICESUMAR'),
  dict(id='cyber-ia',tema='cyber',titulo='Inteligência Artificial',sub='Graduação · o curso do futuro',de='R$ 530,99',por='238,95',icone='IA',palavra='TECNOLOGIA',faixa='',selo='CYBER WEEK UNICESUMAR'),
@@ -22,6 +22,7 @@ def html(c,f):
     else:
         vis=f'<img class="abs foto" src="{c["foto"]}" style="left:{vx}px;top:{vy}px;width:{vd}px;height:{vd}px">'
     faixa=f'<div class="faixa">★ {c["faixa"]} ★</div>' if c['faixa'] else ''
+    if c.get('faixa2'): faixa+=f'<div class="faixa2" style="top:{g["card"][1]-62}px">{c["faixa2"]}</div>'
     cx,cy,cw,ch=g['card'];rx,ry,rw,rh=g['rib'];lx,ly,lw=g['logo'];px,py,pw,ph=g['pill'];kx,ky,kw,kh=g['cta']
     grade='<div class="grade"></div>' if c['tema']=='cyber' else ''
     pillcor='#04112b' if c['tema']=='cyber' else '#fff'
@@ -41,6 +42,7 @@ def html(c,f):
 .cta{{left:{kx}px;top:{ky}px;width:{kw}px;height:{kh}px;background:{t['cta']};border-radius:60px;color:{t['ctat']};font-weight:800;font-size:{int(kh*.43)}px;display:flex;align-items:center;justify-content:center}}.cta b{{color:{t['ctab']};margin:0 12px}}
 .pill{{left:{px}px;top:{py}px;width:{pw}px;height:{ph}px;background:{t['pill']};border-radius:70px;color:{pillcor};text-align:center;padding-top:{int(ph*.08)}px}}.pill .a{{font-size:28px;font-weight:600}}.pill .b{{font-size:{int(ph*.5)}px;font-weight:900;line-height:1.1}}
 .rod{{left:60px;width:960px;text-align:center;color:{t['nota']}}}.end{{top:{g['end']}px;font-size:26px;line-height:1.25;font-weight:700}}.nota{{top:{g['nota']}px;font-size:21px;line-height:1.3;font-weight:500}}
+.faixa2{{position:absolute;left:150px;width:780px;height:70px;background:#0a0a0f;transform:rotate(1.6deg);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:40px;letter-spacing:2px;border:5px solid #ffc43d;border-radius:12px;box-shadow:0 8px 20px #0a0a0f66;z-index:6}}
 .faixa{{position:absolute;left:-60px;top:{g['faixa']}px;width:1200px;height:86px;background:#0a0a0f;transform:rotate(-2.2deg);display:flex;align-items:center;justify-content:center;color:#ffc43d;font-weight:900;font-size:52px;letter-spacing:4px;border-top:7px solid #ff7a45;border-bottom:7px solid #ff7a45;box-shadow:0 10px 24px #0a0a0f55;z-index:5}}
 </style></head><body>{grade}
 <div class="abs ribbon">{c['selo']}</div><img class="abs logo" src="logo.png">
