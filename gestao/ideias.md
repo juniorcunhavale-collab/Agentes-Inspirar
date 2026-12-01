@@ -42,4 +42,8 @@
 | 35 | Procurar o vereador Vinícius (autor das indicações de computadores e robótica nas escolas) como aliado da proposta à prefeitura | Informática | Nori (adendo INEP/Câmara) | — | 💡 | Só depois da conversa com a SMEC; tom institucional |
 | 36 | Oferta para escolas sem laboratório (ex.: EM Norberto, Indicação 848/2023): oficina com kits próprios ou computação desplugada | Informática | Nori | — | 💡 | Rede tem ~1 computador para 23 alunos |
 | 37 | **Formaturas Inspirar 2027** (polo + inglês): pacotes de fotos e celebração vendidos antecipadamente em 10 parcelas, com caixinha separada | Grupo | Júnior (2026-11-20) | — | 🔍 | Plano completo em `relatorios/2026-11-20-plano-formaturas-2027.md`; depende do sinal verde da Unicesumar |
+| 38 | Convênio com empresas e entidades de Pinhão (desconto para funcionários/associados nas 3 frentes) | Grupo | Nori (2026-12-01) | — | 💡 | ~R$ 700/mês (hipótese), custo ~R$ 0, sem tempo do Júnior |
+| 39 | Oferta de Inglês/Informática aos filhos dos alunos do polo | Grupo | Nori (2026-12-01) | — | 💡 | ~R$ 400/mês (hipótese); Giovana apresenta no atendimento |
 | 3 | Base única de clientes (todos os alunos/ex-alunos/leads de todas as frentes) | Grupo | Implantação | — | 💡 | Pré-requisito para cross-sell |
+
+> **Revisão de 01/12 (Elrond + Nori):** sair do papel — 8, 17, 11, 13, 6, 3, 14, 15, 16. Esperar gatilho — 37, 28, 35, 36, 4, 22, 26, 20, 21. Descartar/arquivar — 27, 30, 31, 29, 32 e Hora do Código em dez/26 (25, reabre em dez/27). Cortar — licenciar a plataforma/franquia (33). Notas completas no parecer do Nori.

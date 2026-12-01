@@ -30,7 +30,7 @@
 - **Alunos ativos:** ~100 (estimativa do dono), divididos entre graduação, pós, técnicos e
   profissionalizantes — divisão exata: [PREENCHER]
 - **Repasse médio ao polo:** ~R$ 60 por aluno/mês (estimativa do dono; 30% da mensalidade, que varia conforme o curso)
-- **Receita estimada do polo:** ~100 alunos × R$ 60 ≈ **R$ 6.000/mês** (estimativa, antes de
+- **Receita estimada do polo:** informada em ~R$ 5.000–5.200/mês (repasse; ver `contexto/financeiro.md`). A conta teórica de ~100 alunos × R$ 60 = R$ 6.000 ficou superada (antes de
   evasão/inadimplência — conferir com os repasses reais)
 - **Ponto forte:** graduações da área de **negócios/gestão**
 - **Ponto a melhorar:** **licenciaturas** de modo geral
