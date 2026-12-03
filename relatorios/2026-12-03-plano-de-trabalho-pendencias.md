@@ -1,6 +1,7 @@
 # Plano de trabalho — pontos em aberto (03/12/2026)
 
-> Base: `gestao/pendencias.md` (nº entre parênteses), pareceres de 01/12 e o consolidado do Durin. **Nenhuma atualização foi registrada desde 01/12.** Se algo já foi feito, é só dizer e eu dou baixa.
+> Base: `gestao/pendencias.md` (nº entre parênteses), pareceres de 01/12 e o consolidado do Durin.
+> ⚠️ **Correção (03/12):** os pareceres de 01/12 partiram da branch de 21/11 e **não viram o trabalho de 22 a 30/11 feito em outras sessões** (branches `ccr-eb982eb2-728l1d`, `claude/eager-babbage-6n17bx`, `claude/quirky-euler-tei279`, `ccr-baf3f927-chyxoz`). Lá já estão decididos: meta de +R$ 10 mil **é mensal** (22/11) · **Hora do Código não será feita** (22/11) · **Giovana faz o contato diário com os leads** e o Júnior liga ao consultor (22/11) · **Black Week vai até 07/12 e a Cyber Week de 01 a 14/12** (30/11). Ver a seção G. Se algo já foi feito, é só dizer e eu dou baixa.
 > Recomendações marcadas com ➜ aguardam o OK do Júnior e da Indianara.
 
 ## Resumo executivo
@@ -14,8 +15,8 @@ São 84 pendências ⬜ e 6 🔄. Elas se reduzem a **3 blocos que destravam o r
 | A3 | D1–D6 da plataforma, nome do certificado Ouro e **OK para publicar** o registro de tempo (73, 83) | ➜ todas "A"; "Programador Digital" (insígnia "Mestre Digital") | Telchar, teste de 12/12 |
 | A4 | Preço e formato da Colônia Digital 11–15/01 (25) | ➜ grátis p/ Fundador; R$ 150 p/ os demais (hipótese, Fíli valida) | Merry, Telchar |
 | A5 | Contrato anual da Informática: 12 meses da entrada ou ano civil; início jan × fev (74) | ➜ 12 meses da entrada | Fíli, Orthanc |
-| A6 | Congelar prefeitura (A/B) e formaturas até os gatilhos (45) | ➜ congelar; reabrir em 31/03 e 15/01 | Nori, Celeborn |
-| A7 | Quem chama leads e ex-alunos todo dia, e em que horário (47, 51) | ➜ Indianara + Giovana, bloco fixo diário | Ulmo, Sam |
+| A6 | Congelar prefeitura (A/B) e formaturas até os gatilhos (45). Hora do Código já está fora (decidido 22/11) | ➜ congelar; reabrir em 31/03 e 15/01 | Nori, Celeborn |
+| A7 | ~~Quem chama os leads~~ → **decidido em 22/11: Giovana** (Celeborn acompanha). Falta o horário fixo e confirmar se foi feito; ex-alunos (51) ainda em aberto | ➜ bloco fixo diário | Ulmo, Sam |
 | A8 | Rematrícula do inglês: faixas e reajuste R$ 150 → R$ 199 só na renovação (12) | ➜ 3 faixas; R$ 175 na faixa de risco | Isengard, Fíli |
 
 ## B. Dados e listas que só o Júnior/Indianara têm
@@ -51,10 +52,24 @@ São 84 pendências ⬜ e 6 🔄. Elas se reduzem a **3 blocos que destravam o r
 ## E. Congelado ou aguardando gatilho
 Prefeitura A/B (pend. 40, 43, 44; ideia 28) até 31/03/27 · formaturas (59, 60, 61 vão para fev) até resposta da Unicesumar · Hora do Código (descartada em dez/26) · licenciar plataforma/franquia (cortado) · B2B: ninguém dá aula por ora.
 
+## G. Itens que estavam só nas outras branches (ainda não juntados a `gestao/`)
+| Tema | O que está lá | Em aberto | Quem |
+|---|---|---|---|
+| **Black Week / Cyber Week** (prazos: Black Week até 07/12, prorrogável; Cyber Week 01–14/12) | Artes de feed, carrossel e stories produzidas e padronizadas (1080×1350 e 1080×1920); legendas prontas; norma de artes no `CLAUDE.md` da outra branch | **Alinhar o desconto divulgado:** carrossel diz "60% OFF"; stories de 27/11 usam preços de ~64% (Adm. R$ 191,16; Contábeis R$ 200,52; Pedagogia R$ 196,92). Confirmar com o consultor origem, vigência e fim da campanha; risco de propaganda enganosa (risco 20 da outra branch) | Júnior (Merry ajusta) |
+| Carrossel de gestão | Foi republicado em 4:5? O Instagram cortou em 1:1 | Conferir e republicar | Júnior / Tânia |
+| Artes propostas e não geradas | Carrossel de Pedagogia/licenciaturas, "Matrícula em 3 passos", Black Friday "3 caminhos", stories de atendimento | Só se a campanha continuar | Merry |
+| **Redes do polo** | Tânia é contratada só para Idiomas; **quem publica no @unicesumarpinhao não está definido** | Combinar o trabalho extra e o valor | Júnior |
+| Mascotes (16 imagens do Gemini) | 13 aprováveis; refazer nº 13 e 15; ajustar nº 7; plataforma com prévia Theo e Lia | Ativar a cobrança da API do Gemini (27/11, venceu); aprovar as imagens | Júnior, Merry |
+| **Piloto do mapa mental** (apostila A1, Lição 1) | Desenho pronto; quiz de 5 questões | Júnior escolhe a turma A1 (01/12, venceu) · aplicar quiz antes e 1 semana depois, até 15/12 | Júnior, Pelennor, Isengard |
+| Meta mensal | +R$ 10 mil **por mês** confirmado | Fíli dividir a meta por frente | Fíli |
+
+> **Colisão de numeração:** quatro branches usam o nº 85 e seguintes para itens diferentes, e os meus 85–97 também. Ao juntar as branches é preciso renumerar.
+
 ## F. Arquivos de contexto a atualizar (Durin, depois das decisões)
 Calendário (Black Week, teste de 12/12, formaturas, ondas de compra) · risco 8/11/19 a fundir em um · `decisoes.md` com o que sair da mesa · `[PREENCHER]` críticos: missão, diferenciais, retenção do inglês, evasão do polo.
 
 ## Alertas
+- **Branches paralelas:** o trabalho de 22–30/11 (Black Week, mascotes, mapa mental) ainda não está no quadro oficial; juntar e renumerar antes de seguir.
 - **Fundador:** sem preço, Pix e lista de interessados a 12 dias do fim.
 - **Giovana:** polo no pico + tutoria + possível mudança de turno, sem vínculo definido (risco 6).
 - **Termo LGPD:** o da Informática é de outro projeto — sem ele, nada de foto de criança.
