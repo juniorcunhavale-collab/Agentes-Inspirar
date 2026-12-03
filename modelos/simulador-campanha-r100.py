@@ -108,7 +108,89 @@ def estavel(preco=100.0, giovana=481.0, imposto=0.06, inad=0.10):
             print(f"{n:5}   {m:10.0f}   {'—':>10}                          {'—':>6}")
 
 
+def simular_promo(curva, n_promo=20, preco_promo=100.0, preco_reg=150.0, matricula_reg=100.0,
+                  giovana=481.0, imposto=0.06, inad=0.10, colchao=0.0, max_maq=10, maquinas=2):
+    """R$ 100 para os n_promo primeiros contratos; depois preço regular (+ matrícula).
+    100% da margem vai para o caixa da empresa; sempre que o caixa permite (e sobra o colchão), compra 2 máquinas."""
+    caixa = 0.0
+    nb = maquinas
+    ativos_promo = ativos_reg = 0
+    al_ant = 0
+    linhas, compras = [], []
+    vagas_cheias = None
+    for i, mes in enumerate(MESES):
+        vagas = nb * HORARIOS
+        al = min(curva[i], vagas)
+        espera = curva[i] - al
+        novos = max(0, al - al_ant)
+        n_prom = min(novos, max(0, n_promo - (ativos_promo)))
+        n_regn = novos - n_prom
+        ativos_promo += n_prom
+        ativos_reg += n_regn
+        al_ant = al
+        cobra = i >= 2
+        mens = (ativos_promo * preco_promo + ativos_reg * preco_reg) * (1 - inad) if cobra else 0.0
+        mat = n_regn * matricula_reg if cobra else 0.0
+        rec = mens + mat
+        gio = 0 if i == 0 else (round(0.416 * giovana) if i == 1 else giovana)
+        cust = gio + rec * imposto + (0 if i == 0 else 30) + 100
+        marg = rec - cust
+        caixa += marg
+        if vagas_cheias is None and ativos_promo >= n_promo:
+            vagas_cheias = mes
+        compra = ""
+        while caixa - ONDA >= colchao and nb < max_maq:
+            caixa -= ONDA
+            nb += 2
+            compra += f"+2 máq. (->{nb}) "
+            compras.append((mes, nb))
+        linhas.append(dict(mes=mes, demanda=curva[i], al=al, promo=ativos_promo, reg=ativos_reg, espera=espera,
+                           rec=rec, cust=cust, marg=marg, caixa=caixa, nb=nb, compra=compra))
+    return linhas, compras, vagas_cheias
+
+
+def imprimir_promo(nome, linhas):
+    print(f"== {nome}")
+    print("mês    al  R$100  reg  fila  receita   custo   margem   caixa  máq  compra")
+    for l in linhas:
+        print(f"{l['mes']:6} {l['al']:3} {l['promo']:5} {l['reg']:4} {l['espera']:4} {l['rec']:8.0f} {l['cust']:7.0f} {l['marg']:8.0f} {l['caixa']:7.0f} {l['nb']:4}  {l['compra']}")
+
+
+def resumo_promo(linhas, compras, cheias):
+    marg = [l["marg"] for l in linhas]
+    be = next((l["mes"] for k, l in enumerate(linhas) if k >= 2 and all(m >= 0 for m in marg[k:])), "não no ano")
+    return dict(equilibrio=be, cheias=cheias or "não no ano", compras=", ".join(f"{m}: {n} máq." for m, n in compras) or "nenhuma",
+                margem_ano=sum(marg), receita_ano=sum(l["rec"] for l in linhas), alunos_dez=linhas[-1]["al"],
+                caixa_final=linhas[-1]["caixa"], pior_caixa=min(l["caixa"] for l in linhas), nb=linhas[-1]["nb"],
+                marg_dez=linhas[-1]["marg"], fila=max(l["espera"] for l in linhas))
+
+
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "--promo20":
+        if len(sys.argv) > 2:
+            l, c, v = simular_promo(CURVAS[sys.argv[2]])
+            imprimir_promo(sys.argv[2], l)
+            sys.exit()
+        print("### R$ 100 para os 20 primeiros; depois R$ 150 + matrícula R$ 100; 100% da margem no caixa; compra de 2 máq. sempre que possível")
+        for nome, curva in CURVAS.items():
+            r = resumo_promo(*simular_promo(curva))
+            print(f"{nome:9} 20 vagas cheias={r['cheias']:7} equil.={r['equilibrio']:6} compras: {r['compras']:48} máq.={r['nb']:2} alunos dez={r['alunos_dez']:3} "
+                  f"margem ano=R$ {r['margem_ano']:6.0f} caixa dez=R$ {r['caixa_final']:6.0f} pior caixa=R$ {r['pior_caixa']:5.0f} margem dez=R$ {r['marg_dez']:5.0f} fila={r['fila']}")
+        print("\n-- Sensibilidades (cenário real)")
+        for rot, kw in [("base (R$150 + matrícula R$100 após os 20)", {}),
+                        ("após os 20: R$ 130 sem matrícula", dict(preco_reg=130.0, matricula_reg=0.0)),
+                        ("após os 20: R$ 150 sem matrícula", dict(matricula_reg=0.0)),
+                        ("Giovana 100% (R$ 962)", dict(giovana=962)),
+                        ("manter colchão de R$ 1.500 no caixa", dict(colchao=1500)),
+                        ("imposto 8,5%", dict(imposto=0.085)), ("inadimplência 20%", dict(inad=0.20)),
+                        ("20 vagas lotadas já em fev (escassez)", "lotadas")]:
+            if kw == "lotadas":
+                cv = [0, 0, 20, 24, 26, 28, 29, 29, 31, 33, 35, 36, 36]  # hipótese: o gancho enche as 20 vagas logo
+                r = resumo_promo(*simular_promo(cv))
+            else:
+                r = resumo_promo(*simular_promo(CURVAS["real"], **kw))
+            print(f"{rot:44} equil.={r['equilibrio']:6} compras: {r['compras']:42} máq.={r['nb']:2} margem ano=R$ {r['margem_ano']:6.0f} caixa dez=R$ {r['caixa_final']:6.0f} alunos dez={r['alunos_dez']}")
+        sys.exit()
     if len(sys.argv) > 2 and sys.argv[1] == "-v":
         nome = sys.argv[2]
         l, c, a = simular(CURVAS[nome])

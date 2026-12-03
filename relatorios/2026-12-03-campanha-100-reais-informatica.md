@@ -99,3 +99,24 @@ Para fechar R$ 4.320/mês de receita (meta do plano 2027), a R$ 100 são **48 al
 | 3 | Fíli e Telchar revisarem este modelo (custos de R$ 130, 100% da Giovana, hospedagem) | Fíli, Telchar | 08/12 |
 | 4 | Definir vínculo e custo da Giovana | Sócios + Orthanc | 05/12 |
 | 5 | OK de publicação do registro de tempo e abertura da caixinha Pix do Fundo | Júnior | 04/12 |
+
+---
+
+## Anexo — R$ 100 só para os 20 primeiros, 100% da margem no caixa, compra de 2 máquinas sempre que possível (03/12)
+
+**Regra simulada (E):** os 20 primeiros contratos pagam R$ 100; os seguintes pagam R$ 150 + matrícula R$ 100. Toda a margem entra no caixa; sempre que o caixa cobre R$ 1.960 (2 máq.), compra. Teto de 10 máq. Caixa começa em zero (ponto baixo de −R$ 430 em jan, capital dos sócios). Simulador: `python3 modelos/simulador-campanha-r100.py --promo20`.
+
+| Cenário (curvas do Fíli, H) | 20 vagas cheias | Compras (nº de máq. após) | Margem 2027 | Caixa dez/27 |
+|---|---|---|---|---|
+| Pessimista | não enche em 2027 | Ago (4), Nov (6) | R$ 4.862 | R$ 942 |
+| **Realista** | **Abr** | **Abr (4), Mai (6), Jul (8), Ago (10)** | **R$ 19.907** | **R$ 12.067** |
+| Otimista | Fev | Mar (4), Abr (6), Mai (8/10) | R$ 35.859 | R$ 28.019 |
+| Real +30% | Mar | Mar, Abr, Mai, Jun | R$ 30.872 | R$ 23.032 |
+
+**Realista, mês a mês:** margem positiva já em fev (+R$ 573); 32 alunos em dez; margem mensal de dez R$ 2.604.
+
+**Sensibilidades (realista):** Giovana a 100% (R$ 962) → compras Jun–Out, margem R$ 14.035. Inadimplência 20% → compras Mai–Ago, R$ 16.913. Imposto 8,5% → R$ 19.187. Após os 20 a R$ 130 sem matrícula → R$ 17.713. Colchão de R$ 1.500 no caixa → 1ª compra só em mai. 20 vagas lotadas já em fev (escassez) → 4 compras de mar a jun, R$ 26.290.
+
+**Ressalvas:** (1) a regra ignora a trava de 70% de ocupação; (2) o caixa chega a R$ 87 em maio, sem reserva; (3) acima de 6 máq. o limite é a Giovana (66 vagas) e o custo dela provavelmente passa de 50%; (4) o preço após os 20 é premissa minha; (5) demanda é hipótese do Fíli; (6) conflito do Pacote Fundador com a promoção segue em aberto.
+
+**Próxima ação:** Fíli e Telchar revisam até 08/12; Júnior decide o preço após os 20.
