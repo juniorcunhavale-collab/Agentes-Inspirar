@@ -1,0 +1,133 @@
+"""
+Simulador da campanha "R$ 100 por mês, sem matrícula e sem material" — Inspirar Informática.
+
+Mesma estrutura do simulador do Fíli (modelos/simulador-fundo-informatica.py), para dar resultado comparável:
+  custos = rateio da Giovana + imposto sobre a receita + R$ 30 (a partir de jan) + R$ 100 fixos
+  vagas  = máquinas x 11 horários de tutoria por semana (1 aula/semana por aluno)
+  compra = +2 máquinas (R$ 1.960) quando o Fundo tem o dinheiro E a ocupação do mês seguinte passa de 70%
+Mudanças da campanha: mensalidade única de R$ 100, SEM entradas (matrícula, kit, Colônia paga), 1ª cobrança em fevereiro.
+Premissas do Fíli mantidas: imposto 6% (hipótese), inadimplência 10%, Giovana 50% = R$ 481/mês.
+
+Uso:  python3 modelos/simulador-campanha-r100.py            (resumo de todos os cenários)
+      python3 modelos/simulador-campanha-r100.py -v real    (tabela mês a mês de um cenário)
+"""
+import sys
+
+MESES = ["Dez/26", "Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez/27"]
+# Curvas de alunos pagantes (as mesmas do simulador do Fíli, para isolar o efeito do preço e das taxas)
+CURVAS = {
+    "pess": [0, 0, 8, 10, 11, 12, 12, 11, 13, 14, 15, 15, 14],
+    "real": [0, 0, 14, 18, 21, 23, 24, 24, 27, 29, 31, 32, 32],
+    "otim": [0, 0, 20, 26, 30, 33, 35, 36, 39, 42, 44, 46, 46],
+}
+CURVAS["real+30%"] = [round(a * 1.3) for a in CURVAS["real"]]  # hipótese: preço menor atrai mais gente
+
+HORARIOS = 11      # horários de tutoria por semana (Telchar)
+ONDA = 1960        # 2 máquinas equipadas (R$ 980 cada)
+TETO_FUNDO = 5000
+COLCHAO = 1500
+
+
+def simular(curva, preco=100.0, giovana=481.0, imposto=0.06, inad=0.10, x=0.5,
+            extra_aluno=0.0, maquinas=2, jan_cobra=False):
+    fundo = oper = reserva = caixa = 0.0
+    nb = maquinas
+    linhas, compras = [], []
+    atingiu_onda = None
+    for i, mes in enumerate(MESES):
+        demanda = curva[i]
+        vagas = nb * HORARIOS
+        al = min(demanda, vagas)
+        espera = demanda - al
+        paga = (i >= 2) or (jan_cobra and i == 1)
+        rec = al * preco * (1 - inad) if paga else 0.0
+        gio = 0 if i == 0 else (round(0.416 * giovana) if i == 1 else giovana)
+        cust = gio + rec * imposto + (0 if i == 0 else 30) + 100 + al * extra_aluno
+        marg = rec - cust
+        caixa += marg
+        if marg > 0:
+            p_fundo = x * marg if fundo < TETO_FUNDO else 0.0
+            resto = marg - p_fundo
+            fundo += p_fundo
+            if oper < COLCHAO:
+                add = min(resto, COLCHAO - oper)
+                oper += add
+                resto -= add
+            reserva += resto
+        else:
+            oper += marg  # prejuízo sai do colchão (pode ficar negativo = capital inicial necessário)
+        if atingiu_onda is None and fundo >= ONDA:
+            atingiu_onda = mes
+        compra = ""
+        prox = curva[i + 1] if i + 1 < len(MESES) else demanda
+        while prox / (nb * HORARIOS) > 0.70 and fundo >= ONDA:
+            fundo -= ONDA
+            nb += 2
+            compra += f"+2 máq. (->{nb}) "
+            compras.append((mes, nb))
+        linhas.append(dict(mes=mes, demanda=demanda, al=al, espera=espera, rec=rec, cust=cust, marg=marg,
+                           caixa=caixa, fundo=fundo, oper=oper, reserva=reserva, nb=nb,
+                           ocup=al / vagas, compra=compra))
+    return linhas, compras, atingiu_onda
+
+
+def resumo(linhas, compras, atingiu_onda):
+    marg = [l["marg"] for l in linhas]
+    be = next((l["mes"] for k, l in enumerate(linhas) if all(m >= 0 for m in marg[k:]) and k >= 2), "não no ano")
+    pay = next((l["mes"] for k, l in enumerate(linhas) if l["caixa"] >= 0 and k >= 2), "não no ano")
+    pior = min(l["caixa"] for l in linhas)
+    return dict(
+        equilibrio=be, payback=pay, capital_inicial=-pior if pior < 0 else 0,
+        fundo_1960=atingiu_onda or "não no ano",
+        compras=", ".join(f"{m}: {n} máq." for m, n in compras) or "nenhuma no ano",
+        margem_ano=sum(marg), receita_ano=sum(l["rec"] for l in linhas),
+        alunos_dez=linhas[-1]["al"], espera_max=max(l["espera"] for l in linhas),
+        nb_final=linhas[-1]["nb"],
+    )
+
+
+def imprimir_tabela(nome, linhas):
+    print(f"== {nome}")
+    print("mês    dem  al esp  receita   custo   margem   caixa acum  fundo  máq ocup  compra")
+    for l in linhas:
+        print(f"{l['mes']:6} {l['demanda']:3} {l['al']:3} {l['espera']:3} {l['rec']:8.0f} {l['cust']:7.0f} {l['marg']:8.0f} "
+              f"{l['caixa']:10.0f} {l['fundo']:7.0f} {l['nb']:3} {l['ocup']:4.0%}  {l['compra']}")
+
+
+def estavel(preco=100.0, giovana=481.0, imposto=0.06, inad=0.10):
+    """Margem mensal em regime (sem entradas) e meses para juntar R$ 1.960, por número de alunos."""
+    fixo = giovana + 130
+    unit = preco * (1 - inad) * (1 - imposto)
+    print(f"Contribuição por aluno: R$ {unit:.2f}/mês · custo fixo: R$ {fixo:.0f}/mês · equilíbrio: {fixo / unit:.1f} alunos")
+    print("alunos   margem/mês   meses p/ R$ 1.960 (50% da margem)   (100% da margem)")
+    for n in (8, 10, 12, 16, 22, 30, 44, 48):
+        m = n * unit - fixo
+        if m > 0:
+            print(f"{n:5}   {m:10.0f}   {ONDA / (0.5 * m):10.1f}                          {ONDA / m:6.1f}")
+        else:
+            print(f"{n:5}   {m:10.0f}   {'—':>10}                          {'—':>6}")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 2 and sys.argv[1] == "-v":
+        nome = sys.argv[2]
+        l, c, a = simular(CURVAS[nome])
+        imprimir_tabela(nome, l)
+        sys.exit()
+    print("### Regime (sem entradas)")
+    estavel()
+    print("\n### Cenários (R$ 100, sem matrícula/material; Giovana 50%, imposto 6%, inad. 10%)")
+    for x in (0.5, 1.0):
+        print(f"\n-- Fundo recebe {x:.0%} da margem")
+        for nome, curva in CURVAS.items():
+            l, c, a = simular(curva, x=x)
+            r = resumo(l, c, a)
+            print(f"{nome:9} equil.={r['equilibrio']:6} payback={r['payback']:6} capital inicial=R$ {r['capital_inicial']:.0f} "
+                  f"Fundo R$1.960 em {r['fundo_1960']:8} | compras: {r['compras']} | margem no ano=R$ {r['margem_ano']:.0f} "
+                  f"| alunos dez={r['alunos_dez']} fila máx={r['espera_max']}")
+    print("\n### Sensibilidade (cenário real, Fundo 50%)")
+    for rot, kw in [("base", {}), ("Giovana 100% (R$ 962)", dict(giovana=962)), ("imposto 8,5%", dict(imposto=0.085)),
+                    ("inadimplência 20%", dict(inad=0.20)), ("custo de R$ 8/aluno (impressão)", dict(extra_aluno=8))]:
+        l, c, a = simular(CURVAS["real"], **kw)
+        r = resumo(l, c, a)
+        print(f"{rot:34} equil.={r['equilibrio']:6} payback={r['payback']:6} Fundo R$1.960 em {r['fundo_1960']:8} | {r['compras']} | margem ano=R$ {r['margem_ano']:.0f}")
