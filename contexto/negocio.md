@@ -195,7 +195,7 @@
 - **Registro de interessados (leads):** existe o artifact "Leads Polo Pinhão: matrículas 2026/27"
   (polo). Para o inglês e a informática: [CONFIRMAR]
 - **Redes sociais:**
-  - Inglês: Instagram **@inspirar.idioma** [confirmar o @ exato] e canal no YouTube
+  - Inglês: Instagram **@inspirar.idiomas** (confirmado em 09/12/2026; usado também pela Informática) e canal no YouTube
   - Polo: Instagram próprio e página no Facebook **"Unicesumar Pinhão"**
 - **Social media:** **Tânia** (Inspirar Idiomas). Artes produzidas em conversa com o Júnior
   (participação da Diana: [CONFIRMAR função])
