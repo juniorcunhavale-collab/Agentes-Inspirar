@@ -6,6 +6,7 @@
 | Data | Decisão | Motivo | Alternativas descartadas | Como mediremos | Revisar em |
 |---|---|---|---|---|---|
 | 2026-11-20 | **Pacote Fundador aprovado** para os 10 primeiros alunos da Informática, até 15/12 | Juntar caixa rápido para comprar notebooks | Só taxa de matrícula | Nº de pacotes vendidos até 15/12 | 2026-12-15 |
+| 2026-12-09 | **Nomes dos níveis (D1):** Bronze = Explorador Digital, Prata = Criador Digital, Ouro = Mestre Digital | Conversar com o Programa Futuro Digital | Programador Digital no Ouro | — | — |
 | 2026-12-09 | **Início das aulas da Informática: 11/01/2027** | Lançamento com o Programa Futuro Digital | Fevereiro | Nº de alunos ativos em janeiro | 2027-01-31 |
 | 2026-12-09 | **Colônia Digital suspensa** por enquanto; o lançamento da Informática fica centrado no Programa Futuro Digital | Simplificar o lançamento | Colônia de 11 a 15/01 | — | 2027-01-31 |
 | 2026-12-09 | **Condição de lançamento da Informática (20 primeiros alunos):** mensalidade de R$ 150 por R$ 99; matrícula (R$ 100) e Kit do Aluno (R$ 100) grátis. Nome: **Programa Futuro Digital** (substitui "Pacote Fundador") | Atrair as primeiras turmas | Pacote Fundador (10 vagas, matrícula R$ 50 + jan/fev antecipados) | Nº de vagas preenchidas | 2027-03-31 |
