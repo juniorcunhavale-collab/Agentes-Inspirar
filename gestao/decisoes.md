@@ -6,6 +6,7 @@
 | Data | Decisão | Motivo | Alternativas descartadas | Como mediremos | Revisar em |
 |---|---|---|---|---|---|
 | 2026-11-20 | **Pacote Fundador aprovado** para os 10 primeiros alunos da Informática, até 15/12 | Juntar caixa rápido para comprar notebooks | Só taxa de matrícula | Nº de pacotes vendidos até 15/12 | 2026-12-15 |
+| 2026-12-09 | **Colônia Digital suspensa** por enquanto; o lançamento da Informática fica centrado no Programa Futuro Digital | Simplificar o lançamento | Colônia de 11 a 15/01 | — | 2027-01-31 |
 | 2026-12-09 | **Condição de lançamento da Informática (20 primeiros alunos):** mensalidade de R$ 150 por R$ 99; matrícula (R$ 100) e Kit do Aluno (R$ 100) grátis. Nome: **Programa Futuro Digital** (substitui "Pacote Fundador") | Atrair as primeiras turmas | Pacote Fundador (10 vagas, matrícula R$ 50 + jan/fev antecipados) | Nº de vagas preenchidas | 2027-03-31 |
 | 2026-12-09 | **Mensalidade da Inspirar Informática: R$ 99/mês** (contrato anual) | Preço atrativo para captar | R$ 150 (referência do Fíli) | Nº de matrículas e margem por aluno | 2027-03-31 |
 | 2026-11-21 | **Modo econômico de tokens:** Durin responde direto o simples, 1 agente por vez, relatórios de 1 página, Central 1x por dia, conversas curtas por assunto, agentes de rotina no Sonnet, Radar Legislativo quinzenal | Uso alto de tokens | Manter o ritmo atual | Uso semanal de tokens | 2026-12-21 |
