@@ -18,6 +18,7 @@
 |---|---|---|---|---|
 | **até 15/12/2026** | Informática | **Pacote Fundador** (10 primeiras vagas) | Indianara + Celeborn | Aprovado |
 | **11/01 a 15/01/2027** | Informática | ~~Colônia Digital~~ (suspensa em 09/12) — 1 semana (o dono achou 04/01 cedo demais, logo após o Ano-Novo); Mostra Digital em 15/01 | Giovana + Júnior + Telchar | Proposta |
+| **11/01/2027** | Informática | **Início das aulas da Inspirar Informática** (Programa Futuro Digital) | Giovana + Telchar | Definido |
 | **18/01/2027** | Idiomas | **Início do 1º semestre do inglês** | Júnior | Definido |
 | 08/02/2027 | Idiomas | Recesso de Carnaval | — | Definido |
 | Fev/2027 | Informática | Início da grade regular (Turma Manhã + Turma Tarde) | Giovana + Telchar | Proposta |
