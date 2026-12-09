@@ -89,6 +89,8 @@
 | 82 | Custo de impressão do caderno, certificados e produtos do Bronze | Financeiro | Fíli | 2026-12-10 | ⬜ | Roteiros do Bronze |
 | 83 | **Responder ao Telchar:** D1–D6 (`relatorios/2026-11-21-decisoes-estrutura-plataforma.md`, recomendação = todas "A"), nome do certificado Ouro ("Mestre Digital" ou "Programador Digital"), atalho de salvar do Word nos notebooks, e **OK para publicar** o registro de tempos | Informática | Júnior | 2026-11-27 (publicar até 04/12) | ⬜ | Telchar |
 | 84 | Autorização dos responsáveis para o teste com crianças de 12/12 | Operações | Orthanc → Júnior | 2026-12-05 | ⬜ | Ficha de teste |
+| 85 | **Mudar a turma de inglês de quarta 13h30–15h** para outro horário (a sala passa a ser da Informática às quartas 14h–15h) e avisar as famílias | Idiomas | Júnior (Isengard apoia) | 2026-12-20 | ⬜ | Grade da Informática |
+| 86 | **Ter 10 notebooks até 11/01** (hoje 2) para 10 alunos por horário — orçamento e forma de pagamento sem o dinheiro da matrícula | Informática | Sócios (Fíli calcula, Telchar especifica) | 2026-12-20 | ⬜ | Grade da Informática |
 | 3 | Rodar o primeiro `/diagnostico` geral do negócio após o contexto preenchido | Grupo | Durin | [definir] | ⬜ | Implantação |
 
 ## Concluídas

@@ -6,6 +6,7 @@
 | Data | Decisão | Motivo | Alternativas descartadas | Como mediremos | Revisar em |
 |---|---|---|---|---|---|
 | 2026-11-20 | **Pacote Fundador aprovado** para os 10 primeiros alunos da Informática, até 15/12 | Juntar caixa rápido para comprar notebooks | Só taxa de matrícula | Nº de pacotes vendidos até 15/12 | 2026-12-15 |
+| 2026-12-09 | **Grade inicial da Informática:** sexta 9h–10h e quarta 14h–15h, 10 alunos por horário (20 vagas). A turma de inglês de quarta 13h30–15h muda de horário | Simplificar o lançamento | Grade de 11 horários | Ocupação das 20 vagas | 2027-02-28 |
 | 2026-12-09 | **Nomes dos níveis (D1):** Bronze = Explorador Digital, Prata = Criador Digital, Ouro = Mestre Digital | Conversar com o Programa Futuro Digital | Programador Digital no Ouro | — | — |
 | 2026-12-09 | **Início das aulas da Informática: 11/01/2027** | Lançamento com o Programa Futuro Digital | Fevereiro | Nº de alunos ativos em janeiro | 2027-01-31 |
 | 2026-12-09 | **Colônia Digital suspensa** por enquanto; o lançamento da Informática fica centrado no Programa Futuro Digital | Simplificar o lançamento | Colônia de 11 a 15/01 | — | 2027-01-31 |
