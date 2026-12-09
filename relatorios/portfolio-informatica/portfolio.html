@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>Portfólio Inspirar Informática</title>
+<style>
+:root{
+  --turq:#237f9f; --turq-cl:#6cc3de; --navy:#1c2452; --coral:#ff7a45; --amarelo:#ffc43d;
+  --creme:#fff8ef; --gelo:#eef7fb; --cinza:#5b6478;
+}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Inter",Arial,sans-serif;color:var(--navy);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;padding:18mm 16mm 16mm}
+.pg:last-child{page-break-after:auto}
+h1,h2,h3{font-family:"Inter Display","Inter",sans-serif;margin:0;line-height:1.05;letter-spacing:-.02em}
+h2{font-size:30pt;font-weight:800}
+h3{font-size:14pt;font-weight:800}
+p{margin:0;font-size:11.5pt;line-height:1.5}
+.eyebrow{font-size:9pt;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--turq)}
+.ph{background:#fff1b8;border:1.5px dashed #e0a800;border-radius:4px;padding:0 4px;color:#7a5600;font-weight:700}
+.rodape{position:absolute;left:16mm;right:16mm;bottom:9mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--cinza)}
+.logo{display:inline-flex;align-items:center;justify-content:center;border:2px dashed currentColor;border-radius:10px;padding:6px 14px;font-size:9pt;font-weight:700;opacity:.85}
+.pill{display:inline-block;border-radius:999px;padding:4px 12px;font-size:9pt;font-weight:700}
+
+/* 1. capa */
+.capa{background:linear-gradient(160deg,var(--turq) 0%,#1f6f8b 55%,var(--navy) 100%);color:#fff}
+.capa .logo{color:#fff}
+.capa h1{font-size:48pt;font-weight:900;margin-top:16mm}
+.capa h1 span{color:var(--amarelo)}
+.capa .sub{font-size:15pt;margin-top:6mm;max-width:150mm;opacity:.95;line-height:1.4}
+.capa .tags{margin-top:8mm;display:flex;gap:8px;flex-wrap:wrap}
+.capa .tags .pill{background:rgba(255,255,255,.16);color:#fff}
+.capa .dupla{position:absolute;left:50%;transform:translateX(-50%);bottom:12mm;width:160mm}
+.capa .bolha{position:absolute;bottom:0;left:-20mm;right:-20mm;height:70mm;background:var(--amarelo);border-radius:50% 50% 0 0/40% 40% 0 0}
+.capa .rodape{color:var(--navy);z-index:3}
+
+/* 2. promessa */
+.promessa{background:var(--creme)}
+.promessa h2 span{color:var(--coral)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;margin-top:10mm}
+.card{background:#fff;border-radius:14px;padding:6mm;box-shadow:0 2px 0 rgba(28,36,82,.08)}
+.card .num{font-family:"Inter Display";font-size:26pt;font-weight:900;color:var(--turq)}
+.card h3{margin:2mm 0 2mm}
+.card p{font-size:10.5pt;color:var(--cinza)}
+.citacao{margin-top:12mm;display:flex;align-items:center;gap:8mm;background:var(--navy);color:#fff;border-radius:18px;padding:8mm}
+.citacao img{width:42mm}
+.citacao p{font-size:14pt;line-height:1.4}
+.citacao b{color:var(--amarelo)}
+
+/* 3. como funciona */
+.passos{margin-top:9mm;display:grid;gap:5mm}
+.passo{display:grid;grid-template-columns:16mm 1fr;gap:5mm;align-items:start}
+.passo .n{width:16mm;height:16mm;border-radius:50%;background:var(--turq);color:#fff;font-family:"Inter Display";font-weight:900;font-size:18pt;display:flex;align-items:center;justify-content:center}
+.passo:nth-child(2) .n{background:var(--coral)} .passo:nth-child(3) .n{background:var(--amarelo);color:var(--navy)} .passo:nth-child(4) .n{background:var(--navy)}
+.passo p{color:var(--cinza);font-size:10.5pt;margin-top:1.5mm}
+.rotina{margin-top:10mm;background:var(--gelo);border-radius:16px;padding:6mm}
+.barra{display:flex;height:14mm;border-radius:10px;overflow:hidden;margin-top:4mm;font-size:9pt;font-weight:700;color:#fff}
+.barra div{display:flex;align-items:center;justify-content:center;text-align:center;padding:0 2mm}
+.theo-lado{position:absolute;right:10mm;top:40mm;width:38mm}
+.passos{max-width:128mm}
+.extra-img{position:absolute;right:10mm;bottom:14mm}
+.convite{position:absolute;left:16mm;right:16mm;bottom:20mm;display:flex;align-items:center;gap:6mm;background:var(--gelo);border-radius:18px;padding:6mm}
+.convite img{width:28mm}
+.convite p{font-size:12.5pt}
+
+/* 4. trilha */
+.niveis{margin-top:9mm;display:grid;gap:5mm}
+.nivel{display:grid;grid-template-columns:30mm 1fr;border-radius:16px;overflow:hidden;background:#fff;border:1.5px solid #e3e8f2}
+.nivel .selo{display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;padding:5mm;text-align:center}
+.nivel .selo b{font-family:"Inter Display";font-size:15pt}
+.nivel .selo small{font-size:8.5pt;opacity:.9}
+.nivel .txt{padding:5mm 6mm}
+.nivel .txt p{font-size:10.5pt;color:var(--cinza)}
+.nivel .txt .entrega{margin-top:2mm;font-size:10pt;color:var(--navy)}
+.bronze .selo{background:#b8733a} .prata .selo{background:#8a96a8} .ouro .selo{background:#d9a21b}
+.trilha-nota{margin-top:6mm;font-size:10pt;color:var(--cinza)}
+
+/* 5. pais */
+.pais{background:var(--gelo)}
+.produtos{margin-top:8mm;display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.prod{background:#fff;border-radius:14px;padding:5mm;border-top:5px solid var(--coral)}
+.prod:nth-child(2n){border-top-color:var(--turq)}
+.prod p{font-size:10pt;color:var(--cinza);margin-top:1.5mm}
+.lia-canto{position:absolute;right:10mm;bottom:14mm;width:30mm}
+.mostra{margin-top:7mm;background:var(--navy);color:#fff;border-radius:16px;padding:6mm 6mm;max-width:140mm}
+.mostra p{font-size:11pt}
+
+/* 6. estrutura */
+.lista{margin-top:7mm;display:grid;grid-template-columns:1fr 1fr;gap:4mm 8mm}
+.item{display:flex;gap:4mm;align-items:flex-start}
+.item .ic{flex:0 0 11mm;height:11mm;border-radius:10px;background:var(--turq-cl);display:flex;align-items:center;justify-content:center;color:var(--navy);font-weight:900}
+.item p{font-size:10pt;color:var(--cinza)}
+.item b{color:var(--navy);display:block;font-size:11pt}
+table.grade{margin-top:5mm;width:100%;border-collapse:separate;border-spacing:0;font-size:10pt;border-radius:12px;overflow:hidden;border:1.5px solid #dfe6f0}
+table.grade th,table.grade td{padding:3mm 4mm;text-align:left}
+table.grade th{background:var(--navy);color:#fff}
+table.grade tr:nth-child(2n) td{background:var(--gelo)}
+
+/* 7. colonia */
+.colonia{background:linear-gradient(180deg,var(--amarelo) 0%,#ffd76e 100%)}
+.colonia h2{font-size:34pt}
+.datas{margin-top:6mm;display:inline-block;background:var(--navy);color:#fff;border-radius:14px;padding:4mm 7mm;font-family:"Inter Display";font-weight:800;font-size:18pt}
+.dias{margin-top:7mm;display:grid;grid-template-columns:repeat(5,1fr);gap:3mm}
+.dia{background:#fff;border-radius:12px;padding:4mm 3mm;text-align:center}
+.dia b{display:block;font-size:9pt;color:var(--coral);letter-spacing:.08em}
+.dia span{font-size:9.5pt;font-weight:700;display:block;margin-top:1mm;line-height:1.3}
+.fundador{margin-top:9mm;background:var(--coral);color:#fff;border-radius:18px;padding:7mm;position:relative}
+.fundador h3{font-size:18pt}
+.fundador ul{margin:3mm 0 0;padding-left:5mm;font-size:11pt;line-height:1.6}
+.dupla-col{position:absolute;right:6mm;bottom:12mm;width:70mm}
+
+/* 8. investimento */
+.precos{margin-top:8mm;display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.preco{border-radius:18px;padding:7mm;background:var(--gelo)}
+.preco.dest{background:var(--navy);color:#fff}
+.preco .valor{font-family:"Inter Display";font-size:28pt;font-weight:900;margin-top:2mm}
+.preco ul{margin:3mm 0 0;padding-left:5mm;font-size:10.5pt;line-height:1.6}
+.cta{margin-top:9mm;background:var(--coral);color:#fff;border-radius:18px;padding:8mm;display:grid;grid-template-columns:1fr 44mm;gap:6mm;align-items:center}
+.cta h3{font-size:20pt}
+.cta p{font-size:12pt;margin-top:2mm}
+.cta .qr{height:44mm;border:2px dashed #fff;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:9pt;font-weight:700}
+.endereco{margin-top:7mm;font-size:10.5pt;color:var(--cinza);line-height:1.6}
+</style>
+</head>
+<body>
+
+<!-- 1. CAPA -->
+<section class="pg capa">
+  <span class="logo">[LOGO INSPIRAR]</span>
+  <h1>Inspirar<br><span>Informática</span></h1>
+  <p class="sub">Seu filho aprende a <b>criar, organizar e se proteger</b> no mundo digital, com aulas no ritmo dele e uma tutora ao lado.</p>
+  <div class="tags">
+    <span class="pill">8 a 12 anos</span><span class="pill">1 aula por semana</span><span class="pill">Certificado por nível</span><span class="pill">Pinhão · PR</span>
+  </div>
+  <div class="bolha"></div>
+  <img class="dupla" src="img/dupla.png" alt="Theo e Lia, mascotes da Inspirar Informática">
+  <div class="rodape"><span>Instituto Inspirar · Rua XV de Novembro, nº 54, Sala 2 · Centro</span><span>Rascunho para aprovação</span></div>
+</section>
+
+<!-- 2. PROMESSA -->
+<section class="pg promessa">
+  <div class="eyebrow">Por que Inspirar Informática</div>
+  <h2 style="margin-top:4mm">Seu filho já vive nas telas.<br><span>Que tal ele aprender a criar com elas?</span></h2>
+  <p style="margin-top:6mm;max-width:160mm;font-size:12.5pt">Saber usar o computador de verdade (digitar, escrever um texto, montar uma planilha, navegar com segurança) faz diferença na escola hoje e no trabalho amanhã. Na Inspirar, a criança sai do "só assistir" para o "eu fiz".</p>
+  <div class="grid3">
+    <div class="card"><div class="num">01</div><h3>Aprende fazendo</h3><p>Cada aula termina com algo pronto: um cartão, um texto, uma planilha, um jogo.</p></div>
+    <div class="card"><div class="num">02</div><h3>No ritmo dela</h3><p>Aulas individuais na plataforma: quem vai rápido avança, quem precisa recebe reforço.</p></div>
+    <div class="card"><div class="num">03</div><h3>Com segurança</h3><p>Internet segura, senhas e cuidado com estranhos fazem parte do curso desde o início.</p></div>
+  </div>
+  <div class="citacao">
+    <img src="img/theo-rosto.png" alt="Theo">
+    <p>"E se a gente tentar?" Com o <b>Theo</b> e a <b>Lia</b>, os amigos que acompanham cada missão, aprender tecnologia vira uma aventura.</p>
+  </div>
+  <div class="rodape"><span>Inspirar Informática</span><span>2</span></div>
+</section>
+
+<!-- 3. COMO FUNCIONA -->
+<section class="pg">
+  <img class="theo-lado" src="img/theo.png" alt="Theo">
+  <div class="eyebrow">Como funciona</div>
+  <h2 style="margin-top:4mm;max-width:140mm">Uma aula por semana.<br>Uma conquista por aula.</h2>
+  <div class="passos">
+    <div class="passo"><div class="n">1</div><div><h3>Plataforma própria da Inspirar</h3><p>Missões com explicação, prática e desafio, feitas para crianças de 8 a 12 anos. Inclui simuladores que ensinam os mesmos comandos do Word e do Excel.</p></div></div>
+    <div class="passo"><div class="n">2</div><div><h3>Cada criança no seu ritmo</h3><p>As aulas são individuais: ninguém fica para trás nem espera a turma. Dá para começar em qualquer mês do ano.</p></div></div>
+    <div class="passo"><div class="n">3</div><div><h3>Tutora presente na sala</h3><p>A tutora acompanha cada aluno, tira dúvidas e libera as próximas missões.</p></div></div>
+    <div class="passo"><div class="n">4</div><div><h3>Notebooks prontos na escola</h3><p>Seu filho não precisa ter computador em casa: tudo acontece na nossa sala.</p></div></div>
+  </div>
+  <div class="rotina">
+    <h3>Como é 1 hora de aula</h3>
+    <div class="barra">
+      <div style="flex:8;background:var(--coral)">8 min<br>digitação</div>
+      <div style="flex:47;background:var(--turq)">47 min de missão</div>
+      <div style="flex:5;background:var(--navy)">5 min</div>
+    </div>
+    <p style="margin-top:3mm;font-size:10pt;color:var(--cinza)">Aquecimento de digitação, a missão do dia e, no fim, o "diário de bordo": a criança registra o que aprendeu.</p>
+  </div>
+  <div class="rodape"><span>Inspirar Informática</span><span>3</span></div>
+</section>
+
+<!-- 4. TRILHA -->
+<section class="pg">
+  <div class="eyebrow">O que seu filho aprende</div>
+  <h2 style="margin-top:4mm">Três níveis. Três certificados.</h2>
+  <p style="margin-top:4mm;max-width:165mm">Em um ano, a criança vai do primeiro clique ao primeiro jogo programado. Cada nível termina com certificado e com um trabalho que ela mostra para a família.</p>
+  <div class="niveis">
+    <div class="nivel bronze"><div class="selo"><b>Bronze</b><small>Explorador</small></div><div class="txt"><h3>Dominar o computador</h3><p>Mouse, teclado e digitação, pastas e arquivos, primeiros textos e internet segura.</p><p class="entrega"><b>Leva para casa:</b> Cartão do Explorador e o Pacto da Internet Segura, assinado com a família.</p></div></div>
+    <div class="nivel prata"><div class="selo"><b>Prata</b><small>Criador</small></div><div class="txt"><h3>Criar e organizar</h3><p>Textos com imagens, planilhas que calculam, gráficos e apresentações.</p><p class="entrega"><b>Leva para casa:</b> "Meu livrinho" impresso, a planilha da coleção e o plano da mesada.</p></div></div>
+    <div class="nivel ouro"><div class="selo"><b>Ouro</b><small><span class="ph">[nome D1]</span></small></div><div class="txt"><h3>Pensar como programador</h3><p>Lógica, sequência e repetição; programação em blocos com Scratch; os programas de escritório de verdade.</p><p class="entrega"><b>Leva para casa:</b> um jogo criado por ele e o projeto final do ano.</p></div></div>
+  </div>
+  <img class="extra-img" src="img/dupla.png" alt="Theo e Lia" style="width:62mm">
+  <p class="trilha-nota" style="max-width:110mm">Conteúdo alinhado à BNCC Computação e ao Referencial Curricular do Paraná (Pensamento Computacional, Mundo Digital e Cultura Digital).</p>
+  <div class="rodape"><span>Inspirar Informática</span><span>4</span></div>
+</section>
+
+<!-- 5. PAIS -->
+<section class="pg pais">
+  <img class="lia-canto" src="img/lia.png" alt="Lia">
+  <div class="eyebrow">Para a família</div>
+  <h2 style="margin-top:4mm;max-width:150mm">Você vê o que seu filho aprendeu.</h2>
+  <p style="margin-top:4mm;max-width:145mm">Nada de "o que você fez na aula?" sem resposta. A cada módulo, a criança leva um trabalho para casa e monta o seu portfólio.</p>
+  <div class="produtos" style="max-width:150mm">
+    <div class="prod"><h3>Trabalhos impressos</h3><p>Cartões, textos, planilhas e o livrinho, guardados na pasta do aluno.</p></div>
+    <div class="prod"><h3>Certificados por nível</h3><p>Bronze, Prata e Ouro, entregues a cada etapa concluída.</p></div>
+    <div class="prod"><h3>Pacto da Internet Segura</h3><p>Regras de uso combinadas e assinadas pela criança e pela família.</p></div>
+    <div class="prod"><h3>Diário de bordo</h3><p>Em cada aula, o aluno registra o que aprendeu e o próximo desafio.</p></div>
+  </div>
+  <div class="mostra"><h3 style="color:var(--amarelo)">Mostra para as famílias</h3><p style="margin-top:2mm">Ao fim de cada nível, as crianças apresentam seus projetos aos pais. É o dia de dizer: "fui eu que fiz".</p></div>
+  <div class="rodape"><span>Inspirar Informática</span><span>5</span></div>
+</section>
+
+<!-- 6. ESTRUTURA -->
+<section class="pg">
+  <div class="eyebrow">Estrutura e segurança</div>
+  <h2 style="margin-top:4mm">Um ambiente pensado para crianças.</h2>
+  <div class="lista">
+    <div class="item"><div class="ic">1</div><p><b>Notebooks individuais</b>Equipamentos atualizados, com fone e mouse para cada aluno.</p></div>
+    <div class="item"><div class="ic">2</div><p><b>Turmas pequenas</b>Poucos alunos por horário, com atenção de verdade.</p></div>
+    <div class="item"><div class="ic">3</div><p><b>Tutora acompanhando</b>Alguém sempre presente para ajudar e incentivar.</p></div>
+    <div class="item"><div class="ic">4</div><p><b>Internet protegida</b>Acesso filtrado e regras claras de segurança digital.</p></div>
+    <div class="item"><div class="ic">5</div><p><b>Dados protegidos</b>Imagens e informações das crianças só com autorização dos pais (LGPD).</p></div>
+    <div class="item"><div class="ic">6</div><p><b>Desde 2015 em Pinhão</b>A mesma escola de confiança da Inspirar Idiomas.</p></div>
+  </div>
+  <h3 style="margin-top:10mm">Horários</h3>
+  <table class="grade">
+    <tr><th>Turma</th><th>Para quem estuda</th><th>Horários</th></tr>
+    <tr><td><b>Manhã</b></td><td>à tarde</td><td>Seg a qui, 10h45–11h45 · Sex, 9h–10h</td></tr>
+    <tr><td><b>Tarde</b></td><td>de manhã</td><td>Seg, ter e sex, 14h–15h e 15h–16h</td></tr>
+  </table>
+  <p style="margin-top:3mm;font-size:9.5pt;color:var(--cinza)">Vagas limitadas por horário. <span class="ph">[confirmar grade]</span></p>
+  <div class="convite"><img src="img/lia-rosto.png" alt="Lia"><p><b>Venha conhecer!</b> Agende uma visita: seu filho conhece a sala, os notebooks e a plataforma antes de começar.</p><img src="img/theo-rosto.png" alt="Theo"></div>
+  <div class="rodape"><span>Inspirar Informática</span><span>6</span></div>
+</section>
+
+<!-- 7. COLÔNIA + FUNDADOR -->
+<section class="pg colonia">
+  <div class="eyebrow" style="color:var(--navy)">Comece nas férias</div>
+  <h2 style="margin-top:4mm">Colônia Digital</h2>
+  <div class="datas">11 a 15 de janeiro · 9h às 11h</div>
+  <p style="margin-top:5mm;max-width:165mm;font-size:12pt">Uma semana de missões para a criança experimentar, se divertir e descobrir o quanto já consegue criar.</p>
+  <div class="dias">
+    <div class="dia"><b>SEG</b><span>Computador e teclado</span></div>
+    <div class="dia"><b>TER</b><span>Meu primeiro texto</span></div>
+    <div class="dia"><b>QUA</b><span>Internet segura</span></div>
+    <div class="dia"><b>QUI</b><span>Planilha que calcula</span></div>
+    <div class="dia"><b>SEX</b><span>Projeto + Mostra</span></div>
+  </div>
+  <p style="margin-top:4mm;font-size:10.5pt">Investimento da Colônia: <span class="ph">R$ [valor]</span> · Certificado de participação na Mostra para as famílias.</p>
+  <div class="fundador" style="max-width:120mm">
+    <h3>Pacote Fundador</h3>
+    <p style="margin-top:1mm;font-size:11pt">Para as <b>10 primeiras famílias</b>, até <span class="ph" style="color:#7a5600">[15/12]</span>:</p>
+    <ul>
+      <li>Matrícula com condição especial <span class="ph" style="color:#7a5600">[R$ 50 / Kit]</span></li>
+      <li>Janeiro e fevereiro garantidos</li>
+      <li>Vaga reservada no horário preferido</li>
+    </ul>
+  </div>
+  <img class="dupla-col" src="img/dupla.png" alt="Theo e Lia">
+  <div class="rodape" style="color:var(--navy)"><span>Inspirar Informática</span><span>7</span></div>
+</section>
+
+<!-- 8. INVESTIMENTO -->
+<section class="pg">
+  <div class="eyebrow">Investimento</div>
+  <h2 style="margin-top:4mm">Um ano de conquistas.</h2>
+  <div class="precos">
+    <div class="preco dest">
+      <div class="pill" style="background:var(--amarelo);color:var(--navy)">Contrato anual</div>
+      <div class="valor"><span class="ph">R$ [valor]</span><small style="font-size:12pt;font-weight:600"> /mês</small></div>
+      <ul>
+        <li>1 aula de 1 hora por semana</li>
+        <li>3 níveis com certificado</li>
+        <li>Trabalhos impressos no portfólio</li>
+        <li>Tutora e notebooks na escola</li>
+      </ul>
+    </div>
+    <div class="preco">
+      <h3>Matrícula</h3>
+      <div class="valor" style="font-size:22pt"><span class="ph">R$ [valor ou Kit do Aluno]</span></div>
+      <ul style="color:var(--cinza)">
+        <li>Desconto família de 10% para irmãos <span class="ph">[confirmar]</span></li>
+        <li>Combo Inglês + Informática <span class="ph">[condição]</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="cta">
+    <div><h3>Garanta a vaga do seu filho</h3><p>Fale com a gente pelo WhatsApp <span class="ph" style="color:#7a5600">[(42) 0000-0000]</span> ou venha conhecer a sala e a plataforma.</p></div>
+    <div class="qr">[QR Code do WhatsApp]</div>
+  </div>
+  <img class="extra-img" src="img/lia.png" alt="Lia" style="width:30mm">
+  <p class="endereco" style="max-width:140mm"><b>Instituto Inspirar</b> · Rua XV de Novembro, nº 54, Sala 2 · Centro · Pinhão/PR<br>Segunda a sexta, 8h30–12h e 13h30–18h · Sábado, 8h–12h · Instagram <span class="ph">[@]</span></p>
+  <div class="rodape"><span>Inspirar Informática</span><span>8</span></div>
+</section>
+
+</body>
+</html>
