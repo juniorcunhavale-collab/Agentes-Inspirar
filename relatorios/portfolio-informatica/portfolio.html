@@ -23,6 +23,7 @@ p{margin:0;font-size:11.5pt;line-height:1.5}
 .logo{display:inline-flex;align-items:center;justify-content:center;border:2px dashed currentColor;border-radius:10px;padding:6px 14px;font-size:9pt;font-weight:700;opacity:.85}
 .pill{display:inline-block;border-radius:999px;padding:4px 12px;font-size:9pt;font-weight:700}
 
+.mini-logo{position:absolute;top:10mm;right:14mm;height:13mm}
 /* 1. capa */
 .capa{background:linear-gradient(160deg,var(--turq) 0%,#1f6f8b 55%,var(--navy) 100%);color:#fff}
 .capa .logo{color:#fff}
@@ -33,7 +34,8 @@ p{margin:0;font-size:11.5pt;line-height:1.5}
 .capa h1 span{color:var(--amarelo)}
 .capa .sub{font-size:15pt;margin-top:6mm;max-width:150mm;opacity:.95;line-height:1.4}
 .capa .tags{margin-top:8mm;display:flex;gap:8px;flex-wrap:wrap}
-.capa .tags .pill{background:rgba(255,255,255,.16);color:#fff}
+.capa .tags .pill{background:var(--amarelo);color:var(--navy)}
+.capa .tags .pill:nth-child(2n){background:var(--turq-cl);color:var(--navy)}
 .capa .dupla{position:absolute;left:50%;transform:translateX(-50%);bottom:12mm;width:110mm}
 .capa .bolha{position:absolute;bottom:0;left:-20mm;right:-20mm;height:70mm;background:var(--amarelo);border-radius:50% 50% 0 0/40% 40% 0 0}
 .capa .rodape{color:var(--navy);z-index:3}
@@ -132,7 +134,7 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
 <section class="pg capa">
   <div class="logo-badge"><img src="img/logo-inspirar-informatica.png" alt="Inspirar Informática"></div>
   <h1>Inspirar<br><span>Informática</span></h1>
-  <p class="sub">Seu filho aprende a <b>criar, organizar e se proteger</b> no mundo digital, com aulas no ritmo dele e uma tutora ao lado.</p>
+  <p class="sub">Seu filho aprende a <b>criar, organizar e se proteger</b> no mundo digital, com aulas no ritmo dele e um tutor ao lado.</p>
   <div class="tags">
     <span class="pill">8 a 12 anos</span><span class="pill">1 aula por semana</span><span class="pill">Certificado por nível</span><span class="pill">Pinhão · PR</span>
   </div>
@@ -143,16 +145,17 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
 
 <!-- 2. PROMESSA -->
 <section class="pg promessa">
+  <img class="mini-logo" src="img/logo-inspirar-informatica.png" alt="Inspirar Informática">
   <div class="eyebrow">Por que Inspirar Informática</div>
-  <h2 style="margin-top:4mm">Seu filho já vive nas telas.<br><span>Que tal ele aprender a criar com elas?</span></h2>
-  <p style="margin-top:6mm;max-width:160mm;font-size:12.5pt">Saber usar o computador de verdade (digitar, escrever um texto, montar uma planilha, navegar com segurança) faz diferença na escola hoje e no trabalho amanhã. Na Inspirar, a criança sai do "só assistir" para o "eu fiz".</p>
+  <h2 style="margin-top:4mm">Da tela para a criação.<br><span>Do "só assistir" para o "eu fiz".</span></h2>
+  <p style="margin-top:6mm;max-width:160mm;font-size:12.5pt">Saber usar o computador de verdade (digitar, escrever, organizar informações e navegar com segurança) faz diferença na escola hoje e no trabalho amanhã. Na Inspirar Informática, a criança sai do "só assistir" para o "eu fiz".</p>
   <div class="grid3">
-    <div class="card"><div class="num">01</div><h3>Aprende fazendo</h3><p>Cada aula termina com algo pronto: um cartão, um texto, uma planilha, um jogo.</p></div>
+    <div class="card"><div class="num">01</div><h3>Aprende fazendo</h3><p>Cada aula é uma atividade direcionada, com um objetivo concreto e que faz sentido para a criança.</p></div>
     <div class="card"><div class="num">02</div><h3>No ritmo dela</h3><p>Aulas individuais na plataforma: quem vai rápido avança, quem precisa recebe reforço.</p></div>
-    <div class="card"><div class="num">03</div><h3>Com segurança</h3><p>Internet segura, senhas e cuidado com estranhos fazem parte do curso desde o início.</p></div>
+    <div class="card"><div class="num">03</div><h3>Com segurança</h3><p>Internet segura, senhas e privacidade: a segurança digital faz parte do curso desde o início.</p></div>
   </div>
   <div class="citacao">
-    <img src="img/theo-rosto.png" alt="Theo">
+    <div style="display:flex;gap:2mm;flex:0 0 auto"><img src="img/theo-rosto.png" alt="Theo" style="width:30mm"><img src="img/lia-rosto.png" alt="Lia" style="width:30mm"></div>
     <p>"E se a gente tentar?" Com o <b>Theo</b> e a <b>Lia</b>, os amigos que acompanham cada missão, aprender tecnologia vira uma aventura.</p>
   </div>
   <div class="rodape"><span>Inspirar Informática</span><span>2</span></div>
@@ -160,36 +163,42 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
 
 <!-- 3. COMO FUNCIONA -->
 <section class="pg">
-  <img class="theo-lado" src="img/theo.png" alt="Theo">
+  <img class="mini-logo" src="img/logo-inspirar-informatica.png" alt="Inspirar Informática">
+  <img class="theo-lado" src="img/lia.png" alt="Lia" style="width:30mm">
   <div class="eyebrow">Como funciona</div>
   <h2 style="margin-top:4mm;max-width:140mm">Uma aula por semana.<br>Uma conquista por aula.</h2>
   <div class="passos">
     <div class="passo"><div class="n">1</div><div><h3>Plataforma própria da Inspirar</h3><p>Missões com explicação, prática e desafio, feitas para crianças de 8 a 12 anos. Inclui simuladores que ensinam os mesmos comandos do Word e do Excel.</p></div></div>
     <div class="passo"><div class="n">2</div><div><h3>Cada criança no seu ritmo</h3><p>As aulas são individuais: ninguém fica para trás nem espera a turma. Dá para começar em qualquer mês do ano.</p></div></div>
-    <div class="passo"><div class="n">3</div><div><h3>Tutora presente na sala</h3><p>A tutora acompanha cada aluno, tira dúvidas e libera as próximas missões.</p></div></div>
+    <div class="passo"><div class="n">3</div><div><h3>Acompanhamento do tutor</h3><p>Um tutor acompanha cada aluno na sala, tira dúvidas e libera as próximas missões.</p></div></div>
     <div class="passo"><div class="n">4</div><div><h3>Notebooks prontos na escola</h3><p>Seu filho não precisa ter computador em casa: tudo acontece na nossa sala.</p></div></div>
   </div>
   <div class="rotina">
     <h3>Como é 1 hora de aula</h3>
     <div class="barra">
-      <div style="flex:8;background:var(--coral)">8 min<br>digitação</div>
-      <div style="flex:47;background:var(--turq)">47 min de missão</div>
-      <div style="flex:5;background:var(--navy)">5 min</div>
+      <div style="flex:8;background:var(--coral)"></div>
+      <div style="flex:47;background:var(--turq)"></div>
+      <div style="flex:5;background:var(--navy)"></div>
     </div>
-    <p style="margin-top:3mm;font-size:10pt;color:var(--cinza)">Aquecimento de digitação, a missão do dia e, no fim, o "diário de bordo": a criança registra o que aprendeu.</p>
+    <div style="display:flex;gap:6mm;flex-wrap:wrap;margin-top:3mm;font-size:10pt">
+      <span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--coral);margin-right:5px"></i><b>8 min</b> aquecimento de digitação</span>
+      <span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--turq);margin-right:5px"></i><b>47 min</b> missão do dia</span>
+      <span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--navy);margin-right:5px"></i><b>5 min</b> diário de bordo</span>
+    </div>
   </div>
   <div class="rodape"><span>Inspirar Informática</span><span>3</span></div>
 </section>
 
 <!-- 4. TRILHA -->
 <section class="pg">
+  <img class="mini-logo" src="img/logo-inspirar-informatica.png" alt="Inspirar Informática">
   <div class="eyebrow">O que seu filho aprende</div>
   <h2 style="margin-top:4mm">Três níveis. Três certificados.</h2>
-  <p style="margin-top:4mm;max-width:165mm">Em um ano, a criança vai do primeiro clique ao primeiro jogo programado. Cada nível termina com certificado e com um trabalho que ela mostra para a família.</p>
+  <p style="margin-top:4mm;max-width:165mm">Do primeiro clique à lógica de programação, em três etapas. <b>Cada nível termina com um certificado.</b></p>
   <div class="niveis">
-    <div class="nivel bronze"><div class="selo"><b>Bronze</b><small>Explorador Digital</small></div><div class="txt"><h3>Dominar o computador</h3><p>Mouse, teclado e digitação, pastas e arquivos, primeiros textos e internet segura.</p><p class="entrega"><b>Leva para casa:</b> Cartão do Explorador e o Pacto da Internet Segura, assinado com a família.</p></div></div>
-    <div class="nivel prata"><div class="selo"><b>Prata</b><small>Criador Digital</small></div><div class="txt"><h3>Criar e organizar</h3><p>Textos com imagens, planilhas que calculam, gráficos e apresentações.</p><p class="entrega"><b>Leva para casa:</b> "Meu livrinho" impresso, a planilha da coleção e o plano da mesada.</p></div></div>
-    <div class="nivel ouro"><div class="selo"><b>Ouro</b><small>Mestre Digital</small></div><div class="txt"><h3>Pensar como programador</h3><p>Lógica, sequência e repetição; programação em blocos com Scratch; os programas de escritório de verdade.</p><p class="entrega"><b>Leva para casa:</b> um jogo criado por ele e o projeto final do ano.</p></div></div>
+    <div class="nivel bronze"><div class="selo"><b>Bronze</b><small>Explorador Digital</small></div><div class="txt"><h3>Dominar o computador</h3><p>Mouse, teclado e digitação, pastas e arquivos, primeiros textos e internet segura.</p></div></div>
+    <div class="nivel prata"><div class="selo"><b>Prata</b><small>Criador Digital</small></div><div class="txt"><h3>Criar e organizar</h3><p>Textos com imagens, planilhas que calculam, gráficos e apresentações.</p></div></div>
+    <div class="nivel ouro"><div class="selo"><b>Ouro</b><small>Mestre Digital</small></div><div class="txt"><h3>Pensar como programador</h3><p>Lógica, sequência e repetição; programação em blocos (Scratch) e os programas de escritório de verdade.</p></div></div>
   </div>
   <img class="extra-img" src="img/dupla-gestos.png" alt="Theo e Lia" style="width:62mm">
   <p class="trilha-nota" style="max-width:110mm">Conteúdo alinhado à BNCC Computação e ao Referencial Curricular do Paraná (Pensamento Computacional, Mundo Digital e Cultura Digital).</p>
@@ -198,28 +207,28 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
 
 <!-- 5. PAIS -->
 <section class="pg pais">
-  <img class="lia-canto" src="img/lia.png" alt="Lia">
+  <img class="mini-logo" src="img/logo-inspirar-informatica.png" alt="Inspirar Informática">
+  <img src="img/dupla-gestos.png" alt="Theo e Lia" style="position:absolute;left:50%;transform:translateX(-50%);bottom:16mm;width:95mm">
   <div class="eyebrow">Para a família</div>
-  <h2 style="margin-top:4mm;max-width:150mm">Você vê o que seu filho aprendeu.</h2>
-  <p style="margin-top:4mm;max-width:145mm">Nada de "o que você fez na aula?" sem resposta. A cada módulo, a criança leva um trabalho para casa e monta o seu portfólio.</p>
+  <h2 style="margin-top:4mm;max-width:150mm">Acompanhe a evolução do seu filho.</h2>
+  <p style="margin-top:4mm;max-width:145mm">A cada etapa, a criança registra o que aprendeu e conquista um novo certificado.</p>
   <div class="produtos" style="max-width:150mm">
-    <div class="prod"><h3>Trabalhos impressos</h3><p>Cartões, textos, planilhas e o livrinho, guardados na pasta do aluno.</p></div>
     <div class="prod"><h3>Certificados por nível</h3><p>Bronze, Prata e Ouro, entregues a cada etapa concluída.</p></div>
     <div class="prod"><h3>Pacto da Internet Segura</h3><p>Regras de uso combinadas e assinadas pela criança e pela família.</p></div>
     <div class="prod"><h3>Diário de bordo</h3><p>Em cada aula, o aluno registra o que aprendeu e o próximo desafio.</p></div>
   </div>
-  <div class="mostra"><h3 style="color:var(--amarelo)">Mostra para as famílias</h3><p style="margin-top:2mm">Ao fim de cada nível, as crianças apresentam seus projetos aos pais. É o dia de dizer: "fui eu que fiz".</p></div>
   <div class="rodape"><span>Inspirar Informática</span><span>5</span></div>
 </section>
 
 <!-- 6. ESTRUTURA -->
 <section class="pg">
+  <img class="mini-logo" src="img/logo-inspirar-informatica.png" alt="Inspirar Informática">
   <div class="eyebrow">Estrutura e segurança</div>
   <h2 style="margin-top:4mm">Um ambiente pensado para crianças.</h2>
   <div class="lista">
     <div class="item"><div class="ic">1</div><p><b>Notebooks individuais</b>Equipamentos atualizados, com fone e mouse para cada aluno.</p></div>
     <div class="item"><div class="ic">2</div><p><b>Turmas pequenas</b>Poucos alunos por horário, com atenção de verdade.</p></div>
-    <div class="item"><div class="ic">3</div><p><b>Tutora acompanhando</b>Alguém sempre presente para ajudar e incentivar.</p></div>
+    <div class="item"><div class="ic">3</div><p><b>Acompanhamento do tutor</b>Alguém sempre presente para ajudar e incentivar.</p></div>
     <div class="item"><div class="ic">4</div><p><b>Internet protegida</b>Acesso filtrado e regras claras de segurança digital.</p></div>
     <div class="item"><div class="ic">5</div><p><b>Dados protegidos</b>Imagens e informações das crianças só com autorização dos pais (LGPD).</p></div>
     <div class="item"><div class="ic">6</div><p><b>Desde 2015 em Pinhão</b>A mesma escola de confiança da Inspirar Idiomas.</p></div>
@@ -231,12 +240,13 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
     <tr><td><b>Tarde</b></td><td>Quarta-feira, 14h às 15h</td><td>10 alunos</td></tr>
   </table>
   <p style="margin-top:3mm;font-size:9.5pt;color:var(--cinza)">Vagas limitadas: 10 alunos por turma.</p>
-  <div class="convite"><img src="img/lia-rosto.png" alt="Lia"><p><b>Venha conhecer!</b> Agende uma visita: seu filho conhece a sala, os notebooks e a plataforma antes de começar.</p><img src="img/theo-rosto.png" alt="Theo"></div>
+  <div class="convite"><img src="img/lia-rosto.png" alt="Lia"><p><b>Ficou com alguma dúvida?</b> Fale com a gente e aproveite a condição de lançamento do Programa Futuro Digital.</p><img src="img/theo-rosto.png" alt="Theo"></div>
   <div class="rodape"><span>Inspirar Informática</span><span>6</span></div>
 </section>
 
 <!-- 7. PROGRAMA FUTURO DIGITAL -->
 <section class="pg colonia">
+  <img class="mini-logo" src="img/logo-inspirar-informatica.png" alt="Inspirar Informática">
   <div class="eyebrow" style="color:var(--navy)">Condição de lançamento</div>
   <h2 style="margin-top:4mm">Programa<br>Futuro Digital</h2>
   <div class="datas">Apenas 20 vagas</div>
@@ -248,13 +258,15 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
       <li>Kit do Aluno: <s>R$ 100</s> <b>grátis</b></li>
     </ul>
   </div>
-  <p style="margin-top:6mm;max-width:120mm;font-size:11pt">Início das aulas: <b>11 de janeiro de 2027</b> · Garanta a vaga do seu filho antes que acabe.</p>
+  <p style="margin-top:5mm;max-width:125mm;font-size:11pt"><b>Kit do Aluno:</b> apostila de atividades + acesso ao aplicativo Inspirar Informática.</p>
+  <p style="margin-top:3mm;max-width:120mm;font-size:11pt">Início das aulas: <b>11 de janeiro de 2027</b> · Garanta a vaga do seu filho antes que acabe.</p>
   <img class="dupla-col" src="img/dupla-gestos.png" alt="Theo e Lia">
   <div class="rodape" style="color:var(--navy)"><span>Inspirar Informática</span><span>7</span></div>
 </section>
 
 <!-- 8. INVESTIMENTO -->
 <section class="pg">
+  <img class="mini-logo" src="img/logo-inspirar-informatica.png" alt="Inspirar Informática">
   <div class="eyebrow">Investimento</div>
   <h2 style="margin-top:4mm">Um ano de conquistas.</h2>
   <div class="precos">
@@ -264,8 +276,7 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
       <ul>
         <li>1 aula de 1 hora por semana</li>
         <li>3 níveis com certificado</li>
-        <li>Trabalhos impressos no portfólio</li>
-        <li>Tutora e notebooks na escola</li>
+        <li>Tutor e notebooks na escola</li>
       </ul>
     </div>
     <div class="preco">
@@ -274,7 +285,7 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
         <li>Matrícula: <s>R$ 100</s> <b style="color:var(--coral)">grátis*</b></li>
         <li>Kit do Aluno: <s>R$ 100</s> <b style="color:var(--coral)">grátis*</b></li>
       </ul>
-      <p style="font-size:9.5pt;color:var(--cinza);margin-top:2mm">*Programa Futuro Digital: 20 primeiros alunos. Kit do Aluno: caderno de atividades e guia de consulta para casa.</p>
+      <p style="font-size:9.5pt;color:var(--cinza);margin-top:2mm">*Programa Futuro Digital: 20 primeiros alunos. Kit do Aluno: apostila de atividades + aplicativo Inspirar Informática.</p>
     </div>
   </div>
   <div class="cta">
