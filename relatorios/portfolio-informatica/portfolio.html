@@ -24,7 +24,8 @@ p{margin:0;font-size:11.5pt;line-height:1.5}
 .pill{display:inline-block;border-radius:999px;padding:4px 12px;font-size:9pt;font-weight:700}
 
 .mini-logo{position:absolute;top:10mm;right:14mm;height:13mm}
-.pg p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.pg p{text-align:justify;hyphens:none;-webkit-hyphens:none}
+.destaque{background:var(--amarelo);color:var(--navy);font-weight:800;padding:0 1.5mm;border-radius:4px;white-space:nowrap}
 .rodape{align-items:center}
 .npg{display:inline-flex;align-items:center;justify-content:center;width:8.5mm;height:8.5mm;border-radius:50%;background:var(--turq);color:#fff;font-weight:800;font-size:9pt;box-shadow:0 0 0 1.2mm var(--amarelo)}
 /* 1. capa */
@@ -67,7 +68,7 @@ p{margin:0;font-size:11.5pt;line-height:1.5}
 .barra div{display:flex;align-items:center;justify-content:center;text-align:center;padding:0 2mm}
 .theo-lado{position:absolute;right:10mm;top:40mm;width:38mm}
 .passos{max-width:128mm}
-.extra-img{position:absolute;right:10mm;bottom:14mm}
+.extra-img{position:absolute;right:10mm;bottom:22mm}
 .convite{position:absolute;left:16mm;right:16mm;bottom:20mm;display:flex;align-items:center;gap:6mm;background:var(--gelo);border-radius:18px;padding:6mm}
 .convite img{width:28mm}
 .convite p{font-size:12.5pt}
@@ -116,7 +117,7 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
 .fundador{margin-top:9mm;background:var(--coral);color:#fff;border-radius:18px;padding:7mm;position:relative}
 .fundador h3{font-size:18pt}
 .fundador ul{margin:3mm 0 0;padding-left:5mm;font-size:11pt;line-height:1.6}
-.dupla-col{position:absolute;right:8mm;bottom:14mm;width:68mm}
+.dupla-col{position:absolute;right:8mm;bottom:22mm;width:62mm}
 
 /* 8. investimento */
 .precos{margin-top:8mm;display:grid;grid-template-columns:1fr 1fr;gap:5mm}
@@ -168,7 +169,7 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
 <section class="pg">
   <img class="mini-logo" src="img/logo-inspirar-informatica.png" alt="Inspirar Informática">
   <img class="theo-lado" src="img/lia.png" alt="Lia" style="width:30mm">
-  <div class="eyebrow">Como funciona</div>
+  <div class="eyebrow">Como funciona?</div>
   <h2 style="margin-top:4mm;max-width:140mm">Uma aula por semana.<br>Uma conquista por aula.</h2>
   <div class="passos">
     <div class="passo"><div class="n">1</div><div><h3>Plataforma própria da Inspirar</h3><p>Missões com explicação, prática e desafio, feitas para crianças de 8 a 12 anos. Inclui simuladores que ensinam os mesmos comandos do Word e do Excel.</p></div></div>
@@ -195,7 +196,7 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
 <!-- 4. TRILHA -->
 <section class="pg">
   <img class="mini-logo" src="img/logo-inspirar-informatica.png" alt="Inspirar Informática">
-  <div class="eyebrow">O que seu filho aprende</div>
+  <div class="eyebrow">O que seu filho aprende?</div>
   <h2 style="margin-top:4mm">Três níveis. Três certificados.</h2>
   <p style="margin-top:4mm;max-width:165mm">Do primeiro clique à lógica de programação, em três etapas. <b>Cada nível termina com um certificado.</b></p>
   <div class="niveis">
@@ -211,7 +212,7 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
 <!-- 5. PAIS -->
 <section class="pg pais">
   <img class="mini-logo" src="img/logo-inspirar-informatica.png" alt="Inspirar Informática">
-  <img src="img/dupla-gestos.png" alt="Theo e Lia" style="position:absolute;left:50%;transform:translateX(-50%);bottom:16mm;width:95mm">
+  <img src="img/dupla-gestos.png" alt="Theo e Lia" style="position:absolute;left:50%;transform:translateX(-50%);bottom:22mm;width:92mm">
   <div class="eyebrow">Para a família</div>
   <h2 style="margin-top:4mm;max-width:150mm">Acompanhe a evolução do seu filho.</h2>
   <p style="margin-top:4mm;max-width:145mm">A cada etapa, a criança registra o que aprendeu e conquista um novo certificado.</p>
@@ -243,7 +244,7 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
     <tr><td><b>Tarde</b></td><td>Quarta-feira, 14h às 15h</td><td>10 alunos</td></tr>
   </table>
   <p style="margin-top:3mm;font-size:9.5pt;color:var(--cinza)">Vagas limitadas: 10 alunos por turma.</p>
-  <div class="convite"><img src="img/lia-rosto.png" alt="Lia"><p><b>Ficou com alguma dúvida?</b> Fale com a gente e aproveite a condição de lançamento do Programa Futuro Digital.</p><img src="img/theo-rosto.png" alt="Theo"></div>
+  <div class="convite"><img src="img/lia-rosto.png" alt="Lia"><p><b>Ficou com alguma dúvida?</b> Fale com a gente e aproveite a condição de lançamento do <span class="destaque">Programa Futuro Digital</span>.</p><img src="img/theo-rosto.png" alt="Theo"></div>
   <div class="rodape"><span>Inspirar Informática</span><span class="npg">6</span></div>
 </section>
 
@@ -254,12 +255,15 @@ table.grade tr:nth-child(2n) td{background:var(--gelo)}
   <h2 style="margin-top:4mm">Programa<br>Futuro Digital</h2>
   <div class="datas">Apenas 20 vagas</div>
   <p style="margin-top:6mm;max-width:150mm;font-size:13pt">Para celebrar o lançamento da Inspirar Informática, os 20 primeiros alunos entram com condições que não vão se repetir.</p>
-  <div class="fundador" style="max-width:125mm;margin-top:8mm">
-    <ul style="list-style:none;padding-left:0;font-size:14pt;line-height:1.9;margin:0">
-      <li>Mensalidade: <s>R$ 150</s> <b>R$ 99</b></li>
-      <li>Matrícula: <s>R$ 100</s> <b>grátis</b></li>
-      <li>Kit do Aluno: <s>R$ 100</s> <b>grátis</b></li>
-    </ul>
+  <div class="fundador" style="max-width:128mm;margin-top:7mm;padding:6mm 7mm">
+    <table style="width:100%;border-collapse:collapse;font-size:12pt">
+      <tr style="font-size:9pt;text-transform:uppercase;letter-spacing:.06em;opacity:.9"><td></td><td style="text-align:right;padding-bottom:2mm">Valor normal</td><td style="text-align:right;padding-bottom:2mm">Futuro Digital</td></tr>
+      <tr><td style="padding:1.5mm 0">Mensalidade</td><td style="text-align:right"><s>R$ 150</s></td><td style="text-align:right;font-weight:800">R$ 99</td></tr>
+      <tr><td style="padding:1.5mm 0">Matrícula</td><td style="text-align:right"><s>R$ 100</s></td><td style="text-align:right;font-weight:800">Grátis</td></tr>
+      <tr><td style="padding:1.5mm 0">Kit do Aluno</td><td style="text-align:right"><s>R$ 100</s></td><td style="text-align:right;font-weight:800">Grátis</td></tr>
+      <tr style="border-top:1.5px solid rgba(255,255,255,.6)"><td style="padding:2.5mm 0 1mm"><b>Total no 1º ano</b><br><span style="font-size:8.5pt;opacity:.9">12 mensalidades + matrícula + kit</span></td><td style="text-align:right;vertical-align:top;padding-top:2.5mm"><s>R$ 2.000</s></td><td style="text-align:right;vertical-align:top;padding-top:2.5mm;font-weight:900;font-size:14pt">R$ 1.188</td></tr>
+    </table>
+    <div style="margin-top:4mm;background:var(--amarelo);color:var(--navy);border-radius:10px;padding:2.5mm 4mm;font-weight:800;font-size:13pt;text-align:center">Você economiza R$ 812 no primeiro ano</div>
   </div>
   <p style="margin-top:5mm;max-width:125mm;font-size:11pt"><b>Kit do Aluno:</b> apostila de atividades + acesso ao aplicativo Inspirar Informática.</p>
   <p style="margin-top:3mm;max-width:120mm;font-size:11pt">Início das aulas: <b>11 de janeiro de 2027</b> · Garanta a vaga do seu filho antes que acabe.</p>
