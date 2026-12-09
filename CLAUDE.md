@@ -107,6 +107,7 @@ O uso de tokens precisa ser controlado. Por isso:
 4. **Pesquisa na web só quando o dono pedir** ou quando a decisão depender dela.
 5. **Central de Documentos: republicar no máximo uma vez por dia** (no fim do trabalho do dia), não a cada mudança.
 6. **Conversas curtas, uma por assunto.** A memória fica nos arquivos; não é preciso manter conversas longas.
+8. **Ponto a ponto (pedido do dono, 09/12/2026):** respostas curtas e diretas, um assunto ou uma pergunta por vez.
 7. Agentes de rotina (Valinor, Merry, Sam, Orthanc) usam modelo mais leve (`model: sonnet` no arquivo do agente).
 
 ## 4. Rotinas (comandos disponíveis)
