@@ -93,7 +93,7 @@
 | 86 | Conferir que o carrossel de gestão foi **republicado em 4:5**: o Instagram cortou em 1:1 (faixa, logo e selo cortados). Usar os arquivos de `relatorios/artes-black-week/instagram-1080x1350/` e escolher "Original"/4:5 | Marketing | Júnior / Tânia | 2026-11-30 | ⬜ | Artes Black Week 27/11 |
 | 87 | Artes propostas e **ainda não geradas**: carrossel de Pedagogia/licenciaturas (4 telas), "Matrícula em 3 passos" (feed + 3 stories), Black Friday "3 caminhos" no padrão do carrossel e stories de atendimento até 20h (depende da decisão do horário). Só fazem sentido se a campanha continuar | Marketing | Merry → Júnior aprova | quando o consultor confirmar a vigência | ⬜ | Artes Black Week 27/11 |
 | 88 | Combinar o trabalho extra de redes sociais do polo com a Tânia (contratada só para Idiomas) e quem publica no perfil @unicesumarpinhao | Marketing | Júnior | 2026-12-02 | ⬜ | Plano Black Week (#52) |
-| 89 | **Artes Black Week (prorrogada) e Cyber Week (01–14/12):** produzir no padrão novo (ver LEIA-ME), aprovar e liberar para a Tânia produzir (artes 8, 2 e 3 hoje; demais até 02/12). Ver `relatorios/artes-black-week/LEIA-ME.md` | Marketing | Júnior aprova → Tânia produz (Merry apoia) | 2026-11-30 | ⬜ | Pedido do Júnior 30/11 |
+| 89 | **Artes prontas (Black Week prorrogada, 6 stories de cursos e IA Cyber Week):** conferir a bolsa de 60% e o curso de IA com o consultor, definir valores da Cyber Week (ADS) e publicar. Ver `relatorios/artes-black-week/LEIA-ME.md` | Marketing | Júnior aprova e publica (Tânia apoia) | 2026-12-14 | 🔄 | Pedido do Júnior 30/11 |
 | 3 | Rodar o primeiro `/diagnostico` geral do negócio após o contexto preenchido | Grupo | Durin | [definir] | ⬜ | Implantação |
 
 ## Concluídas
