@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-br"><head><meta charset="utf-8"><title>Portfólio Inspirar Idiomas · Inglês</title>
+<style>
+:root{--az:#349CBC;--azcl:#7CC3D2;--azesc:#155B73;--am:#F8C12A;--amcl:#FFF3CC;--navy:#12303d;--gelo:#eef8fb;--cinza:#51656e}
+@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;font-family:"Inter",Arial,sans-serif;color:var(--navy);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;padding:18mm 16mm}
+.pg:last-child{page-break-after:auto}
+h1,h2,h3{font-family:"Inter Display","Inter",sans-serif;margin:0;line-height:1.05;letter-spacing:-.02em}
+h2{font-size:28pt;font-weight:800}h3{font-size:14pt;font-weight:800}
+p{margin:0;font-size:11pt;line-height:1.5;text-align:justify;hyphens:none}
+.eyebrow{font-size:9pt;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--az);margin-bottom:3mm}
+.mini{position:absolute;top:10mm;right:14mm;height:16mm}
+.rod{position:absolute;left:16mm;right:16mm;bottom:9mm;display:flex;justify-content:space-between;align-items:center;font-size:8pt;color:var(--cinza)}
+.npg{width:8.5mm;height:8.5mm;border-radius:50%;background:var(--az);color:#fff;font-weight:800;font-size:9pt;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1.2mm var(--am)}
+.ph{background:#fff1b8;border:1.5px dashed #e0a800;border-radius:4px;padding:0 4px;color:#7a5600;font-weight:700}
+.foto{border:2px dashed #b9cfd6;background:repeating-linear-gradient(45deg,#f3f9fb,#f3f9fb 8px,#e9f3f6 8px,#e9f3f6 16px);border-radius:14px;display:flex;align-items:center;justify-content:center;text-align:center;color:#6b8791;font-size:9.5pt;font-weight:700;padding:4mm}
+.dest{background:var(--am);padding:0 1.5mm;border-radius:4px;font-weight:800}
+/* capa */
+.capa{background:linear-gradient(160deg,var(--az),var(--azesc) 70%);color:#fff}
+.capa .lg{background:#fff;border-radius:20px;padding:5mm;display:inline-block;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.capa .lg img{height:38mm;display:block}
+.capa h1{font-size:44pt;font-weight:900;margin-top:16mm}.capa h1 span{color:var(--am)}
+.capa .sub{font-size:15pt;margin-top:6mm;max-width:150mm;line-height:1.4}
+.capa .tags{margin-top:8mm;display:flex;gap:8px}.capa .tags b{background:var(--am);color:var(--navy);border-radius:99px;padding:4px 14px;font-size:10pt}
+.capa .foto{position:absolute;left:16mm;right:16mm;bottom:26mm;height:75mm;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.6);color:#fff}
+.capa .rod{color:#fff}
+/* geral */
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin:9mm 0}
+.num{background:var(--gelo);border-radius:14px;padding:5mm;text-align:center}
+.num b{display:block;font-size:26pt;font-weight:900;color:var(--az);font-family:"Inter Display"}
+.num span{font-size:9.5pt;color:var(--cinza)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:7mm}
+.card{border-radius:14px;padding:5mm;background:var(--gelo)}
+.card h3{margin-bottom:2mm}.card p,.card li{font-size:10pt;color:var(--cinza)}
+.card ul{margin:0;padding-left:5mm}.card li{margin-bottom:1.2mm}
+.passos{display:grid;gap:4mm;margin-top:8mm}
+.passo{display:grid;grid-template-columns:13mm 1fr;gap:4mm;align-items:start}
+.passo .n{width:13mm;height:13mm;border-radius:50%;background:var(--az);color:#fff;font-weight:900;font-size:15pt;display:flex;align-items:center;justify-content:center}
+.passo:nth-child(2) .n{background:var(--am);color:var(--navy)}.passo:nth-child(3) .n{background:var(--azesc)}.passo:nth-child(4) .n{background:var(--azcl);color:var(--navy)}
+.passo p{font-size:10pt;color:var(--cinza)}
+/* 3 perfis */
+.perfis{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:7mm}
+.perfil{border-radius:16px;overflow:hidden;border:1.5px solid #dbe9ee}
+.perfil .topo{padding:4mm;color:#fff;font-weight:900;font-size:17pt}
+.perfil:nth-child(1) .topo{background:var(--am);color:var(--navy)}.perfil:nth-child(2) .topo{background:var(--az)}.perfil:nth-child(3) .topo{background:var(--azesc)}
+.perfil .topo small{display:block;font-size:8.5pt;font-weight:700;opacity:.9}
+.perfil .foto{margin:3mm;height:62mm}
+.perfil ul{margin:0 4mm 5mm;padding-left:4mm;font-size:10.5pt;color:var(--cinza)}.perfil li{margin-bottom:1.6mm}
+/* pacote */
+.tab{width:100%;border-collapse:separate;border-spacing:0;margin-top:7mm;font-size:11pt}
+.tab th{background:var(--azesc);color:#fff;padding:3mm;text-align:center}.tab th:first-child{border-radius:10px 0 0 0;text-align:left}.tab th:last-child{border-radius:0 10px 0 0}
+.tab td{padding:3.5mm 3mm;border-bottom:1px solid #dbe9ee;text-align:center;font-weight:700}.tab td:first-child{text-align:left}
+.inclui{display:grid;grid-template-columns:1fr 1fr;gap:3mm 6mm;margin-top:6mm}
+.inclui div{font-size:10.5pt;color:var(--cinza);display:flex;gap:2.5mm}.inclui div:before{content:"✓";color:#fff;background:var(--az);border-radius:50%;width:5mm;height:5mm;min-width:5mm;font-size:8pt;display:flex;align-items:center;justify-content:center;font-weight:900;margin-top:.5mm}
+.pacote{margin-top:7mm;background:var(--navy);color:#fff;border-radius:16px;padding:6mm;display:flex;gap:6mm;align-items:center}
+.pacote>b{font-size:40pt;font-weight:900;color:var(--am);line-height:1}.pacote p{color:#fff;font-size:11pt}
+/* contato */
+.cont{background:linear-gradient(160deg,var(--azesc),var(--az));color:#fff}
+.cont h2{font-size:32pt}.cont .passo p{color:#e6f4f8}
+.cont .box{margin-top:12mm;background:#fff;color:var(--navy);border-radius:16px;padding:6mm;display:grid;gap:3mm;font-size:11pt}
+.cont .rod{color:#fff}
+</style></head><body>
+
+<section class="pg capa">
+ <div class="lg"><img src="img/logo-inspirar-idiomas.png"></div>
+ <h1>Inglês que<br>faz sentido<br>para <span>você.</span></h1>
+ <div class="sub">Aulas presenciais em Pinhão, método próprio e turmas para crianças, adolescentes e adultos. Ano letivo 2027.</div>
+ <div class="tags"><b>Kids</b><b>Teens</b><b>Adultos</b></div>
+ <div class="foto">FOTO DE CAPA: o professor e alunos em aula (com autorização de imagem)</div>
+ <div class="rod"><span>Inspirar Idiomas · Rua XV de Novembro, 54, Sala 02, Centro · Pinhão-PR</span></div>
+</section>
+
+<section class="pg">
+ <img class="mini" src="img/logo-inspirar-idiomas.png">
+ <div class="eyebrow">Quem somos</div>
+ <h2>A escola de inglês<br>de Pinhão, <span class="dest">desde 2015</span></h2>
+ <div class="nums">
+  <div class="num"><b>10+</b><span>anos ensinando inglês na cidade</span></div>
+  <div class="num"><b>80+</b><span>alunos em turmas de todas as idades</span></div>
+  <div class="num"><b>1</b><span>método próprio, apostilas feitas pela escola</span></div>
+ </div>
+ <p>A Inspirar Idiomas nasceu para ensinar inglês de um jeito claro, humano e sem pressa de impressionar. O mesmo professor acompanha a turma, conhece cada aluno pelo nome e ajusta a aula ao ritmo do grupo.</p>
+ <div class="duas">
+  <div class="foto" style="height:62mm">FOTO: a sala de aula / o professor com a turma</div>
+  <div class="foto" style="height:62mm">FOTO: material, apostila e momento de conversação</div>
+ </div>
+ <div class="card" style="margin-top:7mm"><h3>Por que escolher a Inspirar</h3><ul>
+  <li>Turmas pequenas, com atenção a cada aluno.</li>
+  <li>Material e método criados pela própria escola.</li>
+  <li>Acompanhamento da evolução de nível ao longo do ano.</li>
+  <li><span class="ph">[Júnior: incluir depoimentos de alunos/pais e resultados]</span></li></ul></div>
+ <div class="rod"><span>Inspirar Idiomas · Inglês · 2027</span><div class="npg">2</div></div>
+</section>
+
+<section class="pg">
+ <img class="mini" src="img/logo-inspirar-idiomas.png">
+ <div class="eyebrow">O método</div>
+ <h2>Como é a aula<br>de inglês aqui</h2>
+ <p style="margin-top:5mm">Cada encontro de <b>1h30</b> segue uma sequência pensada para o aluno ouvir, entender, falar e fixar. Você sai da aula sabendo usar o que aprendeu.</p>
+ <div class="passos">
+  <div class="passo"><div class="n">1</div><div><h3>Aquecer e aprender palavras</h3><p>A aula começa com imagens e vocabulário do tema da lição, sem tradução no meio da palavra.</p></div></div>
+  <div class="passo"><div class="n">2</div><div><h3>Entender a gramática, passo a passo</h3><p>Cada regra é explicada uma vez, com exemplos e os erros mais comuns para evitar.</p></div></div>
+  <div class="passo"><div class="n">3</div><div><h3>Praticar ouvindo e falando</h3><p>Exercícios de escuta com áudio, diálogos para treinar e atividades em dupla.</p></div></div>
+  <div class="passo"><div class="n">4</div><div><h3>Fixar em casa</h3><p>Tarefa de casa em cada lição, revisões ao longo do ano e a lista "My Words" com o vocabulário do aluno.</p></div></div>
+ </div>
+ <div class="duas">
+  <div class="card"><h3>Apostila própria</h3><ul><li>Criada pela escola, nível A1: 18 lessons e 2 revisões.</li><li>Curiosidades "Você sabia?" e vocabulário extra.</li><li>Respostas e correção ao final de cada lesson.</li></ul></div>
+  <div class="card"><h3>Áudio no celular</h3><ul><li>QR Code em cada exercício de escuta.</li><li>O aluno ouve de novo quantas vezes quiser.</li><li>Espaço para gravar a própria voz e treinar a fala.</li></ul></div>
+ </div>
+ <div class="foto" style="height:36mm;margin-top:6mm">FOTO: páginas da apostila e aluno ouvindo o áudio pelo celular</div>
+ <div class="rod"><span>Inspirar Idiomas · Inglês · 2027</span><div class="npg">3</div></div>
+</section>
+
+<section class="pg">
+ <img class="mini" src="img/logo-inspirar-idiomas.png">
+ <div class="eyebrow">Para cada fase da vida</div>
+ <h2>Turmas para<br>Kids, Teens e Adultos</h2>
+ <p style="margin-top:5mm">A base do método é a mesma. O que muda é o jeito de ensinar, os temas e o ritmo de cada idade.</p>
+ <div class="perfis">
+  <div class="perfil"><div class="topo">Kids<small><span class="ph">[idade]</span></small></div><div class="foto">FOTO: crianças em aula</div>
+   <ul><li>Aprender brincando: músicas, jogos e histórias.</li><li>Primeiro contato com o inglês, sem pressão.</li><li>Pais acompanham o progresso.</li><li><span class="ph">[duração da aula]</span></li></ul></div>
+  <div class="perfil"><div class="topo">Teens<small><span class="ph">[idade]</span></small></div><div class="foto">FOTO: adolescentes em aula</div>
+   <ul><li>Temas do dia a dia dos jovens.</li><li>Conversação e confiança para falar.</li><li>Base para escola, viagens e futuro.</li><li><span class="ph">[duração da aula]</span></li></ul></div>
+  <div class="perfil"><div class="topo">Adultos<small><span class="ph">[idade]</span></small></div><div class="foto">FOTO: adultos em aula</div>
+   <ul><li>Inglês para trabalho, estudo e viagem.</li><li>Horários que cabem na rotina, inclusive à noite.</li><li>Foco no que você realmente usa.</li><li>Aula de 1h30 por semana.</li></ul></div>
+ </div>
+ <div class="card" style="margin-top:8mm"><h3>Qual é o nível certo para você?</h3><p>Quem nunca estudou começa no nível inicial. Quem já estudou conversa com o professor para encontrar a turma ideal. <span class="ph">[Júnior: confirmar se há teste de nível e os níveis seguintes ao A1]</span></p></div>
+ <div class="rod"><span>Inspirar Idiomas · Inglês · 2027</span><div class="npg">4</div></div>
+</section>
+
+<section class="pg">
+ <img class="mini" src="img/logo-inspirar-idiomas.png">
+ <div class="eyebrow">Pacote e investimento</div>
+ <h2>O que você recebe<br>e quanto investe</h2>
+ <div class="pacote"><b>60h</b><p>de curso de inglês no ano letivo de 2027, em 2 semestres, <b>pagas em 12 parcelas mensais</b> de igual valor.</p></div>
+ <table class="tab"><tr><th>Item</th><th>Valor</th></tr>
+  <tr><td>Matrícula (uma vez)</td><td>R$ 100,00</td></tr>
+  <tr><td>Material didático (por semestre)</td><td>R$ 160,00</td></tr>
+  <tr><td>Mensalidade (12 parcelas)</td><td><span class="ph">[definir]</span></td></tr></table>
+ <div class="inclui">
+  <div>1 encontro de 1h30 por semana</div><div>Professor da escola</div>
+  <div>Apostila própria e áudios por QR Code</div><div>Acompanhamento do seu nível</div>
+  <div>Início em 18 de janeiro de 2027</div><div>Calendário acadêmico claro, com férias em julho</div></div>
+ <p style="margin-top:7mm;font-size:10pt;color:var(--cinza)">Pagamento por PIX. As parcelas são fixas durante o ano, sem variação por feriados ou recessos. <span class="ph">[Júnior: se houver desconto família ou condição de matrícula, incluir aqui]</span></p>
+ <div class="duas" style="margin-top:8mm"><div class="card"><h3>Calendário 2027</h3><ul><li>1º semestre: 18/01 a 09/07</li><li>Férias: 12/07 a 25/07</li><li>2º semestre: a partir de 26/07</li><li>Recesso de Carnaval em 08/02</li></ul></div><div class="foto" style="height:42mm">FOTO: aluno(a) estudando com a apostila</div></div>
+ <div class="rod"><span>Inspirar Idiomas · Inglês · 2027</span><div class="npg">5</div></div>
+</section>
+
+<section class="pg cont">
+ <img class="mini" src="img/logo-inspirar-idiomas.png" style="background:#fff;border-radius:10px;padding:2mm">
+ <div class="eyebrow" style="color:var(--am)">Como começar</div>
+ <h2>Vamos conversar?</h2>
+ <div class="passos">
+  <div class="passo"><div class="n">1</div><div><h3>Fale com a gente</h3><p>Pelo WhatsApp ou aqui na escola, tire suas dúvidas.</p></div></div>
+  <div class="passo"><div class="n">2</div><div><h3>Escolha a turma e o horário</h3><p>Veja a turma ideal para a sua idade e rotina.</p></div></div>
+  <div class="passo"><div class="n">3</div><div><h3>Matricule-se</h3><p>Assine o contrato, receba a apostila e comece em 18/01/2027.</p></div></div>
+ </div>
+ <div class="box">
+  <div><b>WhatsApp:</b> <span class="ph">[número do Idiomas]</span></div>
+  <div><b>Instagram:</b> @inspirar.idiomas</div>
+  <div><b>Endereço:</b> Rua XV de Novembro, nº 54, Sala 02, Centro, Pinhão-PR</div>
+  <div class="foto" style="height:60mm;background:#f3f9fb">QR CODE do WhatsApp</div></div>
+ <div class="rod"><span>Inspirar Idiomas · Inglês · 2027</span><div class="npg">6</div></div>
+</section>
+</body></html>
