@@ -51,3 +51,26 @@ Do not add photos, people, fake signatures, QR codes or other text. Do not missp
 - **Prompt 2 em tom claro:** trocar o fundo por marfim com moldura dourada, para economizar tinta ao imprimir.
 - **Selo "lacre" de cera:** pedir um lacre dourado com um "i" no lugar da medalha.
 - **Versão para redes sociais (1080x1350):** mesmo visual, sem assinaturas, com o nome do aluno preenchido, para comemorar a nota 10 no Instagram (só com autorização).
+
+## Prompt 3: versão prata, sem a nota (nota digitada depois)
+Anexos: logo oficial + imagem de `certificado-a1-premium-nota10.pdf` (só como referência de layout).
+
+```
+Redesign this certificate as an elegant, high-end A4 landscape diploma (297x210 mm, 300 dpi), a SILVER edition of the attached gold design, for students with very good grades. Use the attached image as layout reference and the attached official logo exactly as is, inside a round white seal with a polished silver ring.
+
+Style: deep midnight teal background (#0f3140 to #08202b) with fine guilloche banknote-style engraving, double frame in polished metallic SILVER foil (cool platinum gradient highlights, never gold or yellow), ornate diamond corner pieces, soft vignette and a subtle silver glow behind the name. Silver-foil spaced serif title, silver calligraphic name line, cream serif body text. Lower right: a realistic embossed silver medal with two deep teal ribbons, with NO number on it, only a small laurel wreath and the text "MÓDULO A1". Tasteful and museum-quality, never cartoonish.
+
+Write these texts EXACTLY, in Brazilian Portuguese, with all accents correct and no extra words:
+- Title: CERTIFICADO DE MÉRITO
+- Subtitle: INGLÊS · MÓDULO A1 · ÓTIMO APROVEITAMENTO
+- "A Inspirar Idiomas, de Pinhão-PR, confere este certificado a"
+- Name line: leave it as a blank elegant silver line, no name
+- "por concluir o Módulo A1 do curso de Inglês com ótimo aproveitamento, demonstrando dedicação e constância."
+- Two small boxes: "30 horas" with the label "CARGA HORÁRIA", and an EMPTY box with the label "NOTA FINAL" (leave the value space blank, no number)
+- "Pinhão-PR, ____ de ______________ de 20____."
+- Two silver signature lines: "Prof. Júnior Vale" with "Professor responsável", and "Direção" with "Inspirar Idiomas"
+- Small footer: "CERTIFICADO Nº ______ · INSPIRAR IDIOMAS"
+
+Do not write any grade or number "10" anywhere. Do not add photos, people, fake signatures, QR codes or other text. Do not misspell anything. Keep a safe margin of 12 mm on all sides.
+```
+Observação: a nota (por exemplo 9,0) é digitada depois, no campo "NOTA FINAL" em branco.
