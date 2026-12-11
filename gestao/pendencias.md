@@ -91,6 +91,9 @@
 | 84 | Autorização dos responsáveis para o teste com crianças de 12/12 | Operações | Orthanc → Júnior | 2026-12-05 | ⬜ | Ficha de teste |
 | 85 | **Mudar a turma de inglês de quarta 13h30–15h** para outro horário (a sala passa a ser da Informática às quartas 14h–15h) e avisar as famílias | Idiomas | Júnior (Isengard apoia) | 2026-12-20 | ⬜ | Grade da Informática |
 | 86 | **Ter 10 notebooks até 11/01** (hoje 2) para 10 alunos por horário — orçamento e forma de pagamento sem o dinheiro da matrícula | Informática | Sócios (Fíli calcula, Telchar especifica) | 2026-12-20 | ⬜ | Grade da Informática |
+| 87 | Jovem Aprendiz: reunião com a Agência do Trabalhador de Pinhão e preencher endereço/contato [PREENCHER] | Novos negócios | Júnior | 2026-12-18 | ⬜ | Pesquisa Jovem Aprendiz |
+| 88 | Jovem Aprendiz: lista de 15–30 empresas de Pinhão fora do Simples + conferir regras [L] da pesquisa com contador | Novos negócios | Fíli + Orthanc | 2027-01-08 | ⬜ | Pesquisa Jovem Aprendiz |
+| 89 | Jovem Aprendiz: ligar para SENAC, SENAR/Sindicato Rural e CIEE (taxa, parceria de local em Pinhão); decisão no 90º dia (11/03/2027) | Novos negócios | Nori + Indianara | 2027-01-15 | ⬜ | Pesquisa Jovem Aprendiz |
 | 3 | Rodar o primeiro `/diagnostico` geral do negócio após o contexto preenchido | Grupo | Durin | [definir] | ⬜ | Implantação |
 
 ## Concluídas
