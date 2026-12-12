@@ -127,3 +127,15 @@ Keep these texts EXACTLY, in Brazilian Portuguese, unchanged, with all accents c
 Do not add any grade, "nota", CPF, photos, people, fake signatures or QR codes. Do not misspell anything. Output in high resolution (at least 3500 px wide, A4 landscape, 12 mm safe margin).
 ```
 Comparar lado a lado com a versão infantil e escolher.
+
+## Prompt 7: Pré-Kids, frase de conquista (edição de qualquer versão aprovada)
+Anexos: logo oficial + imagem da versão (infantil ou menos infantil) a editar.
+
+```
+Edit the attached certificate changing ONLY the texts below and keeping everything else exactly the same (design, colors, logo, illustrations, layout, other texts, signature lines). Use the attached official logo exactly as is.
+
+- Subtitle: replace with "DE CONCLUSÃO · INGLÊS · PRÉ-KIDS"
+- Main sentence under the name line: replace with "por concluir o módulo Pré-Kids do curso de Inglês."
+
+Write in Brazilian Portuguese, with all accents correct and no extra words. Do not add or remove any other text, grade, "nota", CPF, photos, people, fake signatures or QR codes. Do not misspell anything.
+```
