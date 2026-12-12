@@ -7,3 +7,6 @@ dados/*
 Thumbs.db
 ~$*
 .claude/settings.local.json
+
+# Contratos preenchidos de alunos (dados pessoais, LGPD)
+contratos-alunos-2027/
