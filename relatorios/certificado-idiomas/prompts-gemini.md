@@ -113,3 +113,17 @@ Write these texts EXACTLY, in Brazilian Portuguese, with all accents correct and
 
 Do not write any grade, "nota", "carga horária", CPF or any other text. Do not add real photos, fake signatures or QR codes. Do not misspell anything. Keep a 12 mm safe margin.
 ```
+
+## Prompt 6: Pré-Kids, versão "menos infantil" (edição do certificado aprovado)
+Anexos: logo oficial + imagem do certificado Pré-Kids aprovado (versão com linhas iguais).
+
+```
+Edit the attached certificate to make it more mature, refined and modern, while still friendly and suitable for very young children (a "less childish" but still warm edition). Keep exactly the same layout, text positions, text content and logo seal. Use the attached official logo exactly as is.
+
+Changes: replace the busy, crayon-style colorful border and the scattered balloons, pencils, ABC blocks, clouds and smiling sun with a clean, elegant design. Soft warm-ivory background with a very subtle paper texture. A thin, elegant double frame in teal (#349CBC) with a fine golden-yellow (#F8C12A) inner line, and delicate organic corner details (a few simple stars and small soft watercolor teal and yellow shapes, minimal, not more than one small accent per corner). Title CERTIFICADO in a modern rounded-geometric sans-serif or a refined serif, in deep teal (#155B73) with a single yellow accent, NOT multicolored letters. Replace the cartoon star medal at the lower right with an elegant flat round seal in teal and gold with a small star and the text "PRÉ-KIDS", no smiley face, with two simple ribbons in teal and yellow. Overall mood: calm, premium, welcoming, like a modern private-school diploma, with a tiny hint of playfulness only in the small stars.
+
+Keep these texts EXACTLY, in Brazilian Portuguese, unchanged, with all accents correct and no extra words: CERTIFICADO / DE PARTICIPAÇÃO · INGLÊS · PRÉ-KIDS / "A Inspirar Idiomas, de Pinhão-PR, parabeniza" / blank solid name line (no name) / "por participar com alegria e curiosidade do módulo Pré-Kids do curso de Inglês." / "Pinhão-PR, ____ de ______________ de 20____." / two identical solid signature lines: "Prof. Júnior Vale" (Professor responsável) and a blank line (Responsável) / footer "CERTIFICADO Nº ______ · INSPIRAR IDIOMAS".
+
+Do not add any grade, "nota", CPF, photos, people, fake signatures or QR codes. Do not misspell anything. Output in high resolution (at least 3500 px wide, A4 landscape, 12 mm safe margin).
+```
+Comparar lado a lado com a versão infantil e escolher.
