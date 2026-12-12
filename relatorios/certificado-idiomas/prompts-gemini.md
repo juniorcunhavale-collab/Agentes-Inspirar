@@ -74,3 +74,21 @@ Write these texts EXACTLY, in Brazilian Portuguese, with all accents correct and
 Do not write any grade or number "10" anywhere. Do not add photos, people, fake signatures, QR codes or other text. Do not misspell anything. Keep a safe margin of 12 mm on all sides.
 ```
 Observação: a nota (por exemplo 9,0) é digitada depois, no campo "NOTA FINAL" em branco.
+
+## Prompt 4: certificado de participação (sem nota)
+Anexos: logo oficial + imagem do certificado prata aprovado (só como referência de layout).
+
+```
+Edit the attached certificate keeping the same layout, structure, typography, corner ornaments, guilloche engraving, round logo seal and medal position, but create a calmer PARTICIPATION edition: warm ivory paper background with subtle texture instead of the dark teal, deep teal (#155B73) and bright teal (#349CBC) as main colors, thin frame and ornaments in soft golden-yellow (#F8C12A). Elegant, clean and welcoming, less ceremonial than the gold and silver editions, never cartoonish. Use the attached official logo exactly as is, inside a round white seal with a thin teal ring. Replace the lower-right medal with a small teal round seal with a laurel wreath and the text "MÓDULO A1", with NO ribbons and NO number.
+
+Write EXACTLY, in Brazilian Portuguese, with all accents correct and no extra words:
+- Title: CERTIFICADO
+- Subtitle: DE PARTICIPAÇÃO · INGLÊS · MÓDULO A1
+- Body, centered, in 3 lines: "O Instituto Inspirar Idiomas, de Pinhão, Paraná, certifica que" / a blank elegant name line in script style (no name) / "inscrito(a) sob o CPF nº ______________, participou do Módulo A1 do curso de Inglês, com carga horária de 30 horas."
+- One small box: "30 horas" with the label "CARGA HORÁRIA". There must be NO "NOTA FINAL" box and no grade anywhere.
+- Date: "Pinhão-PR, ____ de ______________ de 20____."
+- Two signature lines: left "Prof. Júnior Vale" with the small label "Professor responsável"; right a blank line with the small label "Aluno(a)"
+- Footer: "CERTIFICADO Nº ______ · INSPIRAR IDIOMAS" (leave the number blank)
+
+Do not write any grade, the word "nota", "Mérito", "Excelência" or "Direção". Do not add photos, people, fake signatures or QR codes. Do not misspell anything. Keep a 12 mm safe margin.
+```
