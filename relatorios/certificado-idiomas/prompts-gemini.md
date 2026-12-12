@@ -92,3 +92,24 @@ Write EXACTLY, in Brazilian Portuguese, with all accents correct and no extra wo
 
 Do not write any grade, the word "nota", "Mérito", "Excelência" or "Direção". Do not add photos, people, fake signatures or QR codes. Do not misspell anything. Keep a 12 mm safe margin.
 ```
+
+## Prompt 5: certificado de participação Pré-Kids (sem nota)
+Anexos: logo oficial + imagem do certificado prata aprovado (só como referência de layout e hierarquia).
+
+```
+Create a playful, cheerful PARTICIPATION certificate for small children (pre-school age) of an English school, A4 landscape (297x210 mm, 300 dpi). Use the attached image only as a reference for layout and text hierarchy, and use the attached official logo exactly as is, inside a round white seal at the top center.
+
+Style: bright and friendly children's-book illustration, flat vector look with soft rounded shapes, warm white paper background. Palette from the school logo: teal (#349CBC), light teal (#7CC3D2) and sunny yellow (#F8C12A), with small touches of coral and soft green. A wide rounded border made of colorful crayon-like waves, with stars, balloons, pencils, ABC letter blocks, clouds and a smiling sun in the corners. A big cute gold star-shaped medal with the text "PRÉ-KIDS" at the lower right. Keep it clean, with plenty of free space around the text so it stays easy to read, not too busy. No realistic people or children's faces, no licensed characters, nothing scary.
+
+Write these texts EXACTLY, in Brazilian Portuguese, with all accents correct and no extra words:
+- Title (big, rounded, colorful letters): CERTIFICADO
+- Subtitle: DE PARTICIPAÇÃO · INGLÊS · PRÉ-KIDS
+- "A Inspirar Idiomas, de Pinhão-PR, parabeniza"
+- A blank, wide, friendly handwriting-style name line (no name)
+- "por participar com alegria e curiosidade do módulo Pré-Kids do curso de Inglês."
+- Date: "Pinhão-PR, ____ de ______________ de 20____."
+- Two signature lines: "Prof. Júnior Vale" with the small label "Professor responsável", and a blank line with the small label "Responsável"
+- Footer: "CERTIFICADO Nº ______ · INSPIRAR IDIOMAS" (leave the number blank)
+
+Do not write any grade, "nota", "carga horária", CPF or any other text. Do not add real photos, fake signatures or QR codes. Do not misspell anything. Keep a 12 mm safe margin.
+```
