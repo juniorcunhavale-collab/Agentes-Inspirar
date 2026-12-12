@@ -139,3 +139,16 @@ Edit the attached certificate changing ONLY the texts below and keeping everythi
 
 Write in Brazilian Portuguese, with all accents correct and no extra words. Do not add or remove any other text, grade, "nota", CPF, photos, people, fake signatures or QR codes. Do not misspell anything.
 ```
+
+## Prompt 8: Pré-Kids, frase "dedicação e zelo" (edição de qualquer versão aprovada)
+Anexos: logo oficial + imagem da versão a editar.
+
+```
+Edit the attached certificate changing ONLY the texts below and keeping everything else exactly the same (design, colors, logo, illustrations, layout, other texts, signature lines). Use the attached official logo exactly as is.
+
+- Subtitle: "DE CONCLUSÃO · INGLÊS · PRÉ-KIDS"
+- Main sentence under the name line, in 2 centered lines: "por participar com dedicação e zelo e concluir o" / "módulo Pré-Kids do curso de Inglês."
+
+Write in Brazilian Portuguese, with all accents correct and no extra words. Do not add or remove any other text, grade, "nota", CPF, photos, people, fake signatures or QR codes. Do not misspell anything.
+```
+Alternativa mais fluida (trocar a frase principal): "por sua dedicação e zelo, concluindo o módulo Pré-Kids do curso de Inglês."
