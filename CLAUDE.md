@@ -110,6 +110,12 @@ O uso de tokens precisa ser controlado. Por isso:
 8. **Ponto a ponto (pedido do dono, 09/12/2026):** respostas curtas e diretas, um assunto ou uma pergunta por vez.
 7. Agentes de rotina (Valinor, Merry, Sam, Orthanc) usam modelo mais leve (`model: sonnet` no arquivo do agente).
 
+## 3.2 Imagens no Gemini (pedido do dono, 23/12/2026)
+
+Sempre que precisar de prompts de imagem, entregar uma **página única com cartões, botão de copiar e
+progresso**, conferir as imagens conforme o dono envia e dizer quais estão ok. Seguir
+`modelos/prompts-gemini/LEIA-ME.md`.
+
 ## 4. Rotinas (comandos disponíveis)
 
 | Comando | Quando usar | O que faz |
